@@ -8,6 +8,9 @@ Minehop and Capsule Movement builds, sources, and checksums. No unrelated
 dependency versions were updated. Native Windows/Steam Deck and multiplayer
 acceptance are still needed before stable promotion.
 
+[Public download/update/rollback validation](TESTING-VALIDATION.md) passed on
+Linux with unchanged seeded maps, waypoints, keybinds, and personal settings.
+
 ## Existing Prism players
 
 Keep your existing instance. Download `existing-instance-updater.zip` from the

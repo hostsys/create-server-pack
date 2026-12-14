@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create Server Pack — testing</title>
+<style>
+  :root { color-scheme: light dark; font: 17px/1.6 system-ui, sans-serif; }
+  body { max-width: 52rem; margin: 3rem auto; padding: 0 1.2rem; }
+  h1,h2 { line-height: 1.2; } code,pre { font-size: .88rem; }
+  pre { padding: 1rem; background: #8882; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+  a { color: light-dark(#0056a6, #8ecaff); } .status { border-left: 4px solid #c68c24; padding-left: 1rem; }
+</style>
+<main>
+<h1>Create Server Pack</h1>
+<p class="status"><strong>Opt-in testing only.</strong> Minecraft 1.20.1 / Fabric Loader 0.18.5.
+Stable is not published. Multiplayer and native Windows/Steam Deck acceptance remain pending.</p>
+<p><a href="https://github.com/hostsys/create-server-pack/releases/tag/testing-2026-12-14-r2">Testing r2 release, sources, changelog, and checksums</a>
+— Create: Gunsmithing 0.16.0 and Sticky Glue 1.18.0, with the existing patched Minehop and Capsule Movement unchanged.</p>
+<h2>Existing Prism players: keep your instance</h2>
+<ol>
+<li>Close Minecraft. Download <a href="https://github.com/hostsys/create-server-pack/releases/download/testing-2026-12-14-r2/existing-instance-updater.zip">existing-instance-updater.zip</a>.</li>
+<li>Use Prism to open your instance's Minecraft folder. Extract only <code>pack-guard.jar</code>,
+<code>packwiz-installer-bootstrap.jar</code>, <code>packwiz-installer.jar</code>, and <code>toolchain.json</code> into it.</li>
+<li>In Edit Instance → Settings → Custom Commands, enable the instance override and paste the command below into Pre-launch.
+Do not overwrite an existing command; ask the operator to combine it.</li>
+<li>Launch the testing instance. Prism supplies its selected Java 17+; no separate Java PATH setup is needed.
+If an unknown conflicting mod version is reported, stop and ask the operator rather than deleting files at random.</li>
+</ol>
+<pre><code>"$INST_JAVA" -jar "$INST_MC_DIR/pack-guard.jar" "$INST_MC_DIR" https://hostsys.github.io/create-server-pack/channels/testing/manifest.json client</code></pre>
+<p><strong>Personal data stays put.</strong> Only explicitly approved mod JARs are managed.
+Maps, waypoints, keybinds, options, personal configuration, saves, screenshots, schematics,
+server lists, and resource/shader selections are not update targets. Keep your existing server address.</p>
+<h2>New players</h2>
+<p>Import <a href="https://github.com/hostsys/create-server-pack/releases/download/testing-2026-12-14-r2/create-server-pack-testing-prism.zip">create-server-pack-testing-prism.zip</a>
+in Prism. Get the private server address and any private configuration from the operator.
+This import ZIP is not a replacement folder for an existing player's instance.</p>
+<h2>Rollback and validation</h2>
+<p>Disable the pre-launch command before rollback. Managed JAR backups are under <code>.pack-update/backups/</code>.
+From the Minecraft folder, run <code>java -jar pack-guard.jar . --rollback</code> using Java 17+.
+This does not undo changes already made to a world; keep normal world backups.</p>
+<p><a href="https://github.com/hostsys/create-server-pack/blob/main/TESTING-VALIDATION.md">Public download and updater validation status</a>
+· <a href="https://github.com/hostsys/create-server-pack#readme">Full instructions</a>
+· <a href="channels/testing/manifest.json">Testing manifest</a></p>
+<p>No live server or existing local Prism instance is updated merely by publishing these files.</p>
+</main>
+</html>

@@ -1,0 +1,54 @@
+# Testing r2: public download and updater validation
+
+Checked 2026-12-14 for the immutable prerelease
+[`testing-2026-12-14-r2`](https://github.com/hostsys/create-server-pack/releases/tag/testing-2026-12-14-r2).
+
+## Passed
+
+- All 18 public release assets downloaded without GitHub authentication and matched
+  their local SHA-256 checksums, including both updater ZIPs and all four runtime JARs.
+- The real public Pages manifest and all 149 packwiz metadata files passed the
+  released Java updater's strict schema, content, and hash checks.
+- A clean disposable Prism-style instance installed all 137 client/common mods
+  from the public channel. The ten server-only source downloads were independently
+  fetched and hash-verified, completing download coverage of all 147 exact pins.
+- A second public-channel launch took the already-current/no-op path.
+- The public existing-instance bundle successfully adopted a disposable existing
+  Prism instance, preserving its other settings and component file and backing up
+  its previous instance configuration.
+- An existing-instance public update replaced the known old 0.15.0 gun and 1.17.0
+  Sticky Glue filenames with the current pair, without duplicate internal mod IDs.
+  All other seeded JAR hashes, including server-only/unmanaged-on-client files,
+  stayed unchanged.
+- Rollback restored the exact old pair and names. All 147 seeded mod hashes were
+  verified after both update and rollback.
+- Eleven seeded personal files stayed byte-for-byte unchanged through fresh
+  installation, adoption, update, and rollback: options/keybinds, Zoomify and
+  personal configuration, current and legacy Xaero maps/waypoints, a save,
+  server list, schematic, and screenshot.
+- The publication path/credential audit admitted only approved metadata and
+  source/release material. No real maps, settings, worlds, logs, private server
+  address, login credentials, or greetings were published.
+- The stable manifest returns HTTP 404; no stable channel was created or promoted.
+
+These public-channel checks ran on Linux with the released Java 17-compatible
+updater and its pinned packwiz toolchain. They supplement the release's gameplay,
+client-linkage, interruption/recovery, conflict-detection, and privacy fixture tests.
+They are not a claim of native Windows or Steam Deck launcher acceptance.
+
+## Still required before stable/server rollout
+
+1. On one Windows PC and one Steam Deck, adopt a backed-up existing Prism test
+   instance using the four files and Pre-launch command in the instructions.
+   Confirm launch, a second no-op launch, conflict reporting, and rollback.
+2. Verify real existing maps, waypoints, keybinds, and personal settings remain
+   unchanged. Keep the same server address/world identifiers.
+3. Test the paired gameplay builds with real players, including shader hood
+   rendering, styled boards, combat, event boundaries/supplies/returns, dailies,
+   and Automaton progression. Profile actual multiplayer events/boards.
+4. After operator acceptance, coordinate the exact server/client pair and publish
+   stable metadata. Keep the tested prerelease and rollback artifacts available.
+
+Publication did not activate an updater on the operator's real instance, modify
+the live server, change any pinned third-party version, or replace the reviewed
+sounds or compatibility patches. The retained runtime JARs are unchanged.
