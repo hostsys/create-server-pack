@@ -7,9 +7,9 @@ The channel's `testing-2026-12-14-r2-metadata1` revision corrects only the
 client/server classification of Show Me What You Got, Create: Oxidized, and
 TabTPS. Their installed client entrypoints must not be omitted by a Prism
 server-only download hint. All runtime versions, hashes, and immutable r2
-asset URLs are unchanged. The original full download check below covered 137
-client/common files plus ten server-only files; the corrected split is 140
-client/common plus seven server-only files.
+asset URLs are unchanged. The corrected split is 140 client/common plus seven
+server-only files. Clean installation, migration, adoption, and rollback were
+rerun against this exact public metadata revision.
 
 ## Passed
 
@@ -17,9 +17,13 @@ client/common plus seven server-only files.
   their local SHA-256 checksums, including both updater ZIPs and all four runtime JARs.
 - The real public Pages manifest and all 149 packwiz metadata files passed the
   released Java updater's strict schema, content, and hash checks.
-- A clean disposable Prism-style instance installed all 137 client/common mods
-  from the public channel. The ten server-only source downloads were independently
+- A clean disposable Prism-style instance installed all 140 client/common mods
+  from the corrected public channel. All server-only source downloads were also
   fetched and hash-verified, completing download coverage of all 147 exact pins.
+- A client installed from the original metadata automatically received the three
+  previously omitted common mods. Their versions and hashes did not change.
+- Offline publisher regression checks cover all 147 installed metadata entries
+  and prevent a Prism server-only hint suppressing a common mod's client entrypoint.
 - A second public-channel launch took the already-current/no-op path.
 - The public existing-instance bundle successfully adopted a disposable existing
   Prism instance, preserving its other settings and component file and backing up
