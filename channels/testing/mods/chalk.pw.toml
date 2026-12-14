@@ -1,0 +1,8 @@
+name = "chalk"
+filename = "chalk-2.2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9993f2e5d645e3c834fbdfbea2fc626980ea50d1fb766f12837bc73390a12174"
+url = "https://cdn.modrinth.com/data/OrtjXTCH/versions/AnIA4EcY/chalk-2.2.4.jar"

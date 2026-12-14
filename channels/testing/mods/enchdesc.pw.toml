@@ -1,0 +1,8 @@
+name = "enchdesc"
+filename = "EnchantmentDescriptions-Fabric-1.20.1-17.1.19.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "187ed376e65f3f2a953c9ecbf3be3c8d90854123f6437202b53fae75944d175e"
+url = "https://cdn.modrinth.com/data/UVtY3ZAC/versions/LeAiyr1s/EnchantmentDescriptions-Fabric-1.20.1-17.1.19.jar"

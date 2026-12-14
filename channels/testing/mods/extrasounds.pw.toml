@@ -1,0 +1,8 @@
+name = "extrasounds"
+filename = "ExtraSoundsNext-fabric-1.20.1-1.4.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "2969ba718aa46ad2bb4541713d19ac8681d617e8cd771fa4e306ee030ff0f2f7"
+url = "https://cdn.modrinth.com/data/jv7tzVE4/versions/ygFs6kYL/ExtraSoundsNext-fabric-1.20.1-1.4.jar"

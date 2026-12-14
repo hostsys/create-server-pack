@@ -1,0 +1,8 @@
+name = "exposure"
+filename = "exposure-1.20.1-1.7.16-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c928456e3078c051d48177afbcc98658767db84cbad9c3198522c67ac52d5571"
+url = "https://cdn.modrinth.com/data/hB899VmG/versions/fiezBPPG/exposure-1.20.1-1.7.16-fabric.jar"

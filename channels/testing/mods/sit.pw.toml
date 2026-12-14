@@ -1,0 +1,8 @@
+name = "sit"
+filename = "sit-1.20.1-27.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "2f1b21fa489aa53082575d8e92cc99e1c6f7f62022c5016db5c378eea9721dc8"
+url = "https://mediafilez.forgecdn.net/files/5378/501/sit-1.20.1-27.jar"

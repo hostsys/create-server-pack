@@ -1,0 +1,8 @@
+name = "mkb"
+filename = "ModernKeyBinding-Fabric-1.20-1.2.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "1a3612a089babf08cc7ae2736150cad9e328b13edd03551b851cf45438d7c857"
+url = "https://cdn.modrinth.com/data/rQszQPD2/versions/OFIAZVy7/ModernKeyBinding-Fabric-1.20-1.2.0.jar"

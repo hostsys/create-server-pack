@@ -1,0 +1,8 @@
+name = "saddle-crafting-backport"
+filename = "saddle-crafting-backport-v1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "4d4437c0506405b2123cc0b473c061bf894a6168dcd02ff4e21d41db4be8251f"
+url = "https://cdn.modrinth.com/data/NF5MRD2M/versions/FY7fyBWO/saddle-crafting-backport-v1.0.jar"

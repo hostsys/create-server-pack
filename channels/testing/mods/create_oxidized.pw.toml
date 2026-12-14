@@ -1,0 +1,8 @@
+name = "create_oxidized"
+filename = "create_oxidized-0.1.1+1.20.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha256"
+hash = "a8a79b1f9286df17003c686c0d1f00d8f1467d9f72d0067de03191cc588d9907"
+url = "https://cdn.modrinth.com/data/X9kjRZeX/versions/TtSEksvr/create_oxidized-0.1.1%2B1.20.1.jar"

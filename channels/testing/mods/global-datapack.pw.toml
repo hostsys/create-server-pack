@@ -1,0 +1,8 @@
+name = "global-datapack"
+filename = "global-datapack-1.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "8fae34aa26c7c42fe891bb5331c89bdea6828228a589f5f4c613842e81ad3a9b"
+url = "https://cdn.modrinth.com/data/bRa9yz7E/versions/z3VuVeLh/global-datapack-1.2.jar"

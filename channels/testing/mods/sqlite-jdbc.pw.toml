@@ -1,0 +1,8 @@
+name = "sqlite-jdbc"
+filename = "sqlite-jdbc-3.41.2.1+20230506-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ffb27e7e2225cc343151170883a6b73e0215f0990fd35cd49454d0fd023d0408"
+url = "https://cdn.modrinth.com/data/GAUIVqEJ/versions/7foxfVOx/sqlite-jdbc-3.41.2.1%2B20230506-all.jar"

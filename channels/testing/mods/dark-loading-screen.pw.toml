@@ -1,0 +1,8 @@
+name = "dark-loading-screen"
+filename = "dark-loading-screen-1.6.14.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "dd8a1850675a185d013fac3afa0675a6422e5d8f89c0e421d83e23ca9b1c0b76"
+url = "https://cdn.modrinth.com/data/h3XWIuzM/versions/HLjyJHzA/dark-loading-screen-1.6.14.jar"

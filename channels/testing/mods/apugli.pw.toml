@@ -1,0 +1,8 @@
+name = "apugli"
+filename = "Apugli-2.10.4+1.20.1-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a566f3f6d3a5ac562686a396254d810e1f6090da86ce2f0e13ef3e04e50b00b5"
+url = "https://mediafilez.forgecdn.net/files/5635/682/Apugli-2.10.4%2B1.20.1-fabric.jar"

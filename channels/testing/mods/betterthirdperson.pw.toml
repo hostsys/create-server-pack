@@ -1,0 +1,13 @@
+name = "betterthirdperson"
+filename = "BetterThirdPerson-Fabric-1.20-1.9.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "e0511e543ebcd6e7241ef7bbc28e6f40ad886b4b1e06972c23c5cbde3b8101ac"
+url = "https://cdn.modrinth.com/data/G1s2WpNo/versions/1yJzEpzh/BetterThirdPerson-Fabric-1.20-1.9.0.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"

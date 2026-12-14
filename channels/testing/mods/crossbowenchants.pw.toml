@@ -1,0 +1,8 @@
+name = "crossbowenchants"
+filename = "Crossbow-Enchants-1.4.0+1.20-1.20.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "45cb8fbce92a9fc0362ee584839f6ef0c31099b541c0b1d6529a642f136155af"
+url = "https://cdn.modrinth.com/data/oc8u3EXG/versions/P3mXGV1V/Crossbow-Enchants-1.4.0%2B1.20-1.20.4.jar"

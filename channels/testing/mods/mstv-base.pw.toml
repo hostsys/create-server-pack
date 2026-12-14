@@ -1,0 +1,8 @@
+name = "mstv-base"
+filename = "MoreStickVariants-1.4.10+1.20.1-Fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f9e7187045e658c17d1824ab2915dcff1293acb51d44e4c8d6ff4c0d9be8148e"
+url = "https://cdn.modrinth.com/data/ZVv4e6pP/versions/c28MItve/MoreStickVariants-1.4.10%2B1.20.1-Fabric.jar"

@@ -1,0 +1,13 @@
+name = "xaeroworldmap"
+filename = "XaerosWorldMap_1.39.12_Fabric_1.20.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "be5cdd58d0fb4cc81b128435e050f1c7c290fdc3e4b48199cf2c727946887fd7"
+url = "https://cdn.modrinth.com/data/NcUtCpym/versions/XBgSFzXh/XaerosWorldMap_1.39.12_Fabric_1.20.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"

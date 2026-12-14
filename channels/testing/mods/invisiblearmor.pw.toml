@@ -1,0 +1,8 @@
+name = "invisiblearmor"
+filename = "invisiblearmor-1.20.1-v0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d7c8ca8c257337ca6ac6c9c272fa7d9938acc625cf9d5ff655d41bc24c62b25b"
+url = "https://cdn.modrinth.com/data/ouZujiu4/versions/5jtleBdP/invisiblearmor-1.20.1-v0.2.jar"

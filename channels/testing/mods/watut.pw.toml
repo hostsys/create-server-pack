@@ -1,0 +1,8 @@
+name = "watut"
+filename = "watut-fabric-1.20.1-1.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1f3da9141ca583b1bcc706e9826aa79d788b2b0c59202508c596526dc1016e67"
+url = "https://cdn.modrinth.com/data/AtB5mHky/versions/Ub8MHZaV/watut-fabric-1.20.1-1.2.3.jar"

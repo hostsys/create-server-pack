@@ -1,0 +1,8 @@
+name = "jei"
+filename = "jei-1.20.1-fabric-15.20.0.118.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "51d5cc7f873e636ec5b0fb64f931ac9c4e1befae14e9cb5d8b2dd3245c9abdf3"
+url = "https://cdn.modrinth.com/data/u6dRKJwZ/versions/9FYfyBM7/jei-1.20.1-fabric-15.20.0.118.jar"

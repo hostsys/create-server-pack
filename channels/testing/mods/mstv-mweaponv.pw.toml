@@ -1,0 +1,8 @@
+name = "mstv-mweaponv"
+filename = "MoreWeaponVariants-1.4.0+1.20.1-Fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e31438b84db170e7a7f5d2f9d709a6b1575622612534db0550c10ab118a81c57"
+url = "https://cdn.modrinth.com/data/TAu3MvxJ/versions/w5CINsGH/MoreWeaponVariants-1.4.0%2B1.20.1-Fabric.jar"

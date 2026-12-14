@@ -1,0 +1,8 @@
+name = "mr_lead_recipebackport"
+filename = "leadrecipe-1.20-1.21.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "eb39752b509831e1b39db223df4d7d7fdcc90afc4321a0c551d6aaa165b7f0f0"
+url = "https://cdn.modrinth.com/data/2lIVpHAE/versions/WsBAkN6W/leadrecipe-1.20-1.21.5.jar"

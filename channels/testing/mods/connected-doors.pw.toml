@@ -1,0 +1,8 @@
+name = "connected-doors"
+filename = "connected-doors-1.2+1.20.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "8b3e17a25d5921b14226993a62d8f5be48e27730800a0fe6ff9edea675963fc5"
+url = "https://cdn.modrinth.com/data/3KwAcCSv/versions/tnuNyIy1/connected-doors-1.2%2B1.20.jar"

@@ -1,0 +1,8 @@
+name = "smwyg"
+filename = "ShowMeWhatYouGot-1.20-1.1.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha256"
+hash = "e2149f73148e4fff866800225db121088178252c468894f65cc5c628e2e68ac8"
+url = "https://cdn.modrinth.com/data/jTUiUpsh/versions/fQQ8wvKT/ShowMeWhatYouGot-1.20-1.1.1.jar"

@@ -1,0 +1,8 @@
+name = "playercollars"
+filename = "PlayerCollars-1.2.10+1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "83c467f3d7b77e074c57a8fa9d31903fbe879c464989bbf2f0be08e158f76be8"
+url = "https://cdn.modrinth.com/data/E1XS8bXN/versions/Vdj1eZfS/PlayerCollars-1.2.10%2B1.20.1.jar"

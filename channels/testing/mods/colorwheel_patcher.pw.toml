@@ -1,0 +1,13 @@
+name = "colorwheel_patcher"
+filename = "colorwheel_patcher-fabric-1.0.5+mc1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "bf86c060026c6bec70a2b0b81e8e40d1a0a109b34cac017da4cbce9b2460d918"
+url = "https://cdn.modrinth.com/data/KPsw5jDu/versions/Y2YtN7G7/colorwheel_patcher-fabric-1.0.5%2Bmc1.20.1.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"

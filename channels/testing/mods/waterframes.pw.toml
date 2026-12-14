@@ -1,0 +1,8 @@
+name = "waterframes"
+filename = "waterframes-FABRIC-mc1.20.1-v2.1.22.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7d8cff807bc53eaa6f4af2dc6c565d28a81663818c3dc566fd7c3a445b7b0962"
+url = "https://cdn.modrinth.com/data/eBzFuVTM/versions/arCNnrup/waterframes-FABRIC-mc1.20.1-v2.1.22.jar"

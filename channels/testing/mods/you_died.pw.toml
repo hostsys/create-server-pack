@@ -1,0 +1,8 @@
+name = "you_died"
+filename = "YouDied-1.20-3.0.0.17-fabric.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "323cb89a967213377eebbfe4631beb9ae6beaa8502da22a537fc9c22009b04ba"
+url = "https://cdn.modrinth.com/data/QgxY6tZf/versions/TZY9CbPg/YouDied-1.20-3.0.0.17-fabric.jar"

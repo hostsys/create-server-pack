@@ -1,0 +1,8 @@
+name = "nemos-moreladdervariants"
+filename = "NemosMoreLadderVariants-1.0.9+1.20.1-Fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e31253b0cf598a8c767a531d91f6428f1a5ec0ff5e2a1f2b71b58de862bb70cc"
+url = "https://cdn.modrinth.com/data/5fsOIs5O/versions/294PVA8t/NemosMoreLadderVariants-1.0.9%2B1.20.1-Fabric.jar"

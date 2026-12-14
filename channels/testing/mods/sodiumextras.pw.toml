@@ -1,0 +1,13 @@
+name = "sodiumextras"
+filename = "sodiumextras-fabric-1.0.7-1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "c3b24e230beb1e69d6c11fe3d5c9f9683ffb141d696d60b8bf6c229b0aed5495"
+url = "https://cdn.modrinth.com/data/vqqx0QiE/versions/FdVKLVds/sodiumextras-fabric-1.0.7-1.20.1.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"

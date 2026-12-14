@@ -1,0 +1,8 @@
+name = "jeresources"
+filename = "JustEnoughResources-Fabric-1.20.1-1.4.0.247.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "86ba80927b955997cfffbc08c62511febf37bc4171d0971a9e6b4b919ad9e8a2"
+url = "https://cdn.modrinth.com/data/uEfK2CXF/versions/9HWvOVzO/JustEnoughResources-Fabric-1.20.1-1.4.0.247.jar"

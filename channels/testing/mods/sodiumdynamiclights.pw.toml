@@ -1,0 +1,8 @@
+name = "sodiumdynamiclights"
+filename = "sodiumdynamiclights-fabric-1.0.10-1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "9de7f31d4e44d8564c31cdbf51a03042a8092f4c7a502f84934017cee3597dde"
+url = "https://cdn.modrinth.com/data/PxQSWIcD/versions/EYnKyLWV/sodiumdynamiclights-fabric-1.0.10-1.20.1.jar"

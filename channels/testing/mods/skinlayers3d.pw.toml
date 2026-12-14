@@ -1,0 +1,8 @@
+name = "skinlayers3d"
+filename = "skinlayers3d-fabric-1.11.2-mc1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "9f76e7018eca0a20bb6c4f269d7192e14beba375f7fb9064425804d6fbdaab96"
+url = "https://cdn.modrinth.com/data/zV5r3pPn/versions/ehuN4Oh0/skinlayers3d-fabric-1.11.2-mc1.20.1.jar"

@@ -1,0 +1,13 @@
+name = "particlerain"
+filename = "particlerain-4.0.3-1.20.1-fabric.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "8b2b00ed6fa355501c60ece5ddb709bb6b16b3224297a33650bc0bc5aa8f8a93"
+url = "https://mediafilez.forgecdn.net/files/9430/165/particlerain-4.0.3-1.20.1-fabric.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"

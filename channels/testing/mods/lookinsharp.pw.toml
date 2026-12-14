@@ -1,0 +1,8 @@
+name = "lookinsharp"
+filename = "lookinsharp-fabric-1.20.1-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "afa460da9c4fb7a1147df49fb56132e477a0e4e472a8e22d97db452570a2e835"
+url = "https://cdn.modrinth.com/data/RLMXoOXH/versions/PkfegkuC/lookinsharp-fabric-1.20.1-1.0.2.jar"

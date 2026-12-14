@@ -1,0 +1,8 @@
+name = "door_knocking"
+filename = "door_knocking-1.0.0+1.20.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "0a666bf4d50f74568874378618e478932ea5a2815449baaa8ad7f33fcaefff02"
+url = "https://cdn.modrinth.com/data/MyreyrL3/versions/UUMrL5of/door_knocking-1.0.0%2B1.20.jar"

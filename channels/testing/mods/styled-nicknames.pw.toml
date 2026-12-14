@@ -1,0 +1,8 @@
+name = "styled-nicknames"
+filename = "styled-nicknames-1.2.1+1.20.jar"
+side = "server"
+
+[download]
+hash-format = "sha256"
+hash = "43e1ce274351849036e61de4265203dd2370bb792a2a92cfefd94bf4a575b616"
+url = "https://cdn.modrinth.com/data/DOk6Gcdi/versions/9k8RQJkW/styled-nicknames-1.2.1%2B1.20.jar"

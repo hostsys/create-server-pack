@@ -1,0 +1,8 @@
+name = "midnightlib"
+filename = "midnightlib-fabric-1.9.1+1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "8501f64ace34bd702ae7df2612c562a1fe5f60cc43f0b1cbb31a150df4a03230"
+url = "https://cdn.modrinth.com/data/codAaoxh/versions/H83eN0R5/midnightlib-fabric-1.9.1%2B1.20.1.jar"

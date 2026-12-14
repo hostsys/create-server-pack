@@ -1,0 +1,8 @@
+name = "sort_it_out"
+filename = "sort_it_out-fabric-1.1.4+1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "13cd49cc75ba5f12d7cf9b4d110ae66e10d82117dfabb64e2bdd5f29d6252101"
+url = "https://cdn.modrinth.com/data/jcOSOvm1/versions/3fjv0Kim/sort_it_out-fabric-1.1.4%2B1.20.1.jar"

@@ -1,0 +1,8 @@
+name = "create"
+filename = "create-fabric-6.0.8.1+build.1744-mc1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a613603fb08d967c5a4138d1adb7374c4a347b91e489fe21579a4cff4f40105a"
+url = "https://cdn.modrinth.com/data/Xbc0uyRg/versions/HAqwA6X1/create-fabric-6.0.8.1%2Bbuild.1744-mc1.20.1.jar"

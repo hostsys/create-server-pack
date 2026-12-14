@@ -1,0 +1,8 @@
+name = "creeperoverhaul"
+filename = "creeperoverhaul-3.0.2-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "cdbfbdfe66dab1791b9a79f11fffa64615e7d8f70a8dbe2228aed7f147e32d43"
+url = "https://cdn.modrinth.com/data/MI1LWe93/versions/Mw0Hq1SZ/creeperoverhaul-3.0.2-fabric.jar"

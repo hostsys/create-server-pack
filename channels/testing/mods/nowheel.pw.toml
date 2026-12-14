@@ -1,0 +1,13 @@
+name = "nowheel"
+filename = "nowheel-2.1.1+1.20.1fabric.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "cc1a817ec4216016f979a7f1487ef6cd492359a192c7b2f4048a55ab60cc288e"
+url = "https://cdn.modrinth.com/data/c47YxuuI/versions/5Lpc8HCI/nowheel-2.1.1%2B1.20.1fabric.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"

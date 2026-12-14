@@ -1,0 +1,8 @@
+name = "banhammer"
+filename = "banhammer-0.7.1+1.20.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha256"
+hash = "f5933b4464235988272858d24d9189b33acc2090e1e620ddd5468c7fbba83ad9"
+url = "https://cdn.modrinth.com/data/Wpqg0ciI/versions/G7qtTNmv/banhammer-0.7.1%2B1.20.1.jar"

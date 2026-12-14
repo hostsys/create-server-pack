@@ -1,0 +1,13 @@
+name = "chat_heads"
+filename = "chat_heads-0.14.2-fabric-1.20.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "6314799c174cdfa938e5a836c8c6e2d471101707f32a3fceee43d6d405796c9d"
+url = "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/LqyYQRzJ/chat_heads-0.14.2-fabric-1.20.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"
