@@ -3,6 +3,14 @@
 Checked 2026-12-14 for the immutable prerelease
 [`testing-2026-12-14-r2`](https://github.com/hostsys/create-server-pack/releases/tag/testing-2026-12-14-r2).
 
+The channel's `testing-2026-12-14-r2-metadata1` revision corrects only the
+client/server classification of Show Me What You Got, Create: Oxidized, and
+TabTPS. Their installed client entrypoints must not be omitted by a Prism
+server-only download hint. All runtime versions, hashes, and immutable r2
+asset URLs are unchanged. The original full download check below covered 137
+client/common files plus ten server-only files; the corrected split is 140
+client/common plus seven server-only files.
+
 ## Passed
 
 - All 18 public release assets downloaded without GitHub authentication and matched

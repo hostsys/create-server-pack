@@ -1,6 +1,6 @@
 name = "smwyg"
 filename = "ShowMeWhatYouGot-1.20-1.1.1.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha256"

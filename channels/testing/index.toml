@@ -132,7 +132,7 @@ metafile = true
 
 [[files]]
 file = "mods/create_oxidized.pw.toml"
-hash = "4a9091d13d865d085765fef97ddc23388086e960dc93ec3120511874bd4d22ac"
+hash = "5adc85193f1598819dca112dbb645c89f127110883c4ed8c8dc44ffa13f0f252"
 metafile = true
 
 [[files]]
@@ -577,7 +577,7 @@ metafile = true
 
 [[files]]
 file = "mods/smwyg.pw.toml"
-hash = "fffe7a2f1589b10d7472378aaf8f77e1e0d06aaa98d7906cf25f67135d4f4bbe"
+hash = "df6950cf136cdcc21fed24fceb46e1cbf1d09b1c4c92b42151f08cf0d7e7c642"
 metafile = true
 
 [[files]]
@@ -647,7 +647,7 @@ metafile = true
 
 [[files]]
 file = "mods/tabtps-fabric.pw.toml"
-hash = "e9c34d05a33fe4f6dd648f3de07084cc441f344b75af0a1630b5eadc8aef351d"
+hash = "8be2b46e6bf511af378abe2814f9d09a07eb175eb4e29224b28f7d4428b4728a"
 metafile = true
 
 [[files]]
