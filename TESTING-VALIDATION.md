@@ -32,6 +32,12 @@ pins, backups, no-op launch, exact rollback, and 13 unchanged personal/cache fil
 All runtime pins remain unchanged. Existing instances must select Fabric Loader
 0.18.5 in Prism once; the updater does not change launcher components.
 
+Revision `metadata6` (2026-12-15) recognizes 44 verified older Sticky Glue runtime
+builds from the owned release archive, including 1.9.1. The shipped updater passed
+the 1.9.1 migration, backup, repeat launch, rollback, and eleven unchanged personal
+file checks. A modified same-name/version JAR remained blocked and preserved.
+All runtime pins, updater binaries, and previous approvals remain unchanged.
+
 ## Passed
 
 - All 18 public release assets downloaded without GitHub authentication and matched
