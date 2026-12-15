@@ -18,6 +18,13 @@ were verified. Real-JAR fixtures using the unchanged released updater passed
 migration, repeat launch, and rollback; all eleven personal-file sentinels were
 unchanged. All mod pins remain unchanged.
 
+Revision `metadata4` approves official older/alternate Entity Culling, Fabric API,
+JamLib, and Lithium builds. Official hashes and Fabric identities were verified.
+A complete 136-JAR prior-install fixture passed automatic migration to all 140
+client/common pins with live artifact downloads, backups, unchanged extra mods,
+no-op repeat launch, exact rollback, and eleven unchanged personal files. No runtime
+pin, updater binary, or immutable release asset changed.
+
 ## Passed
 
 - All 18 public release assets downloaded without GitHub authentication and matched

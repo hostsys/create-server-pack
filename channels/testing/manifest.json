@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "testing-2026-12-14-r2-metadata3",
+  "version": "testing-2026-12-14-r2-metadata4",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -423,7 +423,9 @@
       "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/xM6y5W1N/entityculling-fabric-1.12.1-mc1.20.1.jar",
       "side": "both",
       "optional": false,
-      "legacyHashes": []
+      "legacyHashes": [
+        "637b6f30d8c7d51f107eddce095ab205f5768751aa3f9bd9ad11577da04dbbd0"
+      ]
     },
     {
       "id": "exposure",
@@ -459,7 +461,9 @@
       "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/UapVHwiP/fabric-api-0.92.6%2B1.20.1.jar",
       "side": "both",
       "optional": false,
-      "legacyHashes": []
+      "legacyHashes": [
+        "3278787c04ad636525b5c3400dff8302420f79279f6d51ce3edc0149060d12eb"
+      ]
     },
     {
       "id": "fabric-language-kotlin",
@@ -603,7 +607,9 @@
       "url": "https://cdn.modrinth.com/data/IYY9Siz8/versions/wdcx00dY/jamlib-fabric-1.3.6%2B1.20.1-patch.1.jar",
       "side": "both",
       "optional": false,
-      "legacyHashes": []
+      "legacyHashes": [
+        "e209f375028ec596e838ae6d84b7761e82eed15e14aea3fa483830781b2d9f77"
+      ]
     },
     {
       "id": "jei",
@@ -666,7 +672,9 @@
       "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/iEcXOkz4/lithium-fabric-mc1.20.1-0.11.4.jar",
       "side": "both",
       "optional": false,
-      "legacyHashes": []
+      "legacyHashes": [
+        "3ba94ad91e86e80985cd3df43de1c5c8cf0808a998c260e21a8eb10468d6a5be"
+      ]
     },
     {
       "id": "lookinsharp",
@@ -1490,6 +1498,6 @@
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
     "index.toml": "4e62a605d8450f411336379f6b94ddf765cae074e236970dbc165f1a828c54aa",
-    "pack.toml": "6c2ae86453cdcd3475ca155a187e33a4c6012ef87ca11003061856d3aa9941d1"
+    "pack.toml": "747a4ad67739b3e3d0fdf6ea65f2c36a71f95032e38c925a9cd0d37088692ebd"
   }
 }
