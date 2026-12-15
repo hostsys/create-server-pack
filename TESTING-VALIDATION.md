@@ -11,11 +11,12 @@ asset URLs are unchanged. The corrected split is 140 client/common plus seven
 server-only files. Clean installation, migration, adoption, and rollback were
 rerun against this exact public metadata revision.
 
-Revision `testing-2026-12-14-r2-metadata2` also recognizes the official Better
-Advancements Fabric 1.20.1 0.4.2.25 JAR for automatic backup and replacement.
-Its official download hash and Fabric identity were verified. A real-JAR fixture
-using the unchanged released updater passed migration, repeat launch, and rollback;
-all eleven personal-file sentinels were unchanged. All mod pins remain unchanged.
+Revisions `metadata2` and `metadata3` also recognize the official Better
+Advancements Fabric 1.20.1 0.4.2.25 and Colorwheel Fabric 1.20.1 1.3.0 JARs for
+automatic backup and replacement. Official download hashes and Fabric identities
+were verified. Real-JAR fixtures using the unchanged released updater passed
+migration, repeat launch, and rollback; all eleven personal-file sentinels were
+unchanged. All mod pins remain unchanged.
 
 ## Passed
 
