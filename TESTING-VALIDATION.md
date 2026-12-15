@@ -25,6 +25,13 @@ client/common pins with live artifact downloads, backups, unchanged extra mods,
 no-op repeat launch, exact rollback, and eleven unchanged personal files. No runtime
 pin, updater binary, or immutable release asset changed.
 
+Revision `metadata5` recognizes exported baseline builds of Create, Distant
+Horizons, Colorwheel, Colorwheel Patcher, and Sticky Glue. Both a complete 126-JAR
+baseline and the 136-JAR later-install fixture passed migration to 140 client/common
+pins, backups, no-op launch, exact rollback, and 13 unchanged personal/cache files.
+All runtime pins remain unchanged. Existing instances must select Fabric Loader
+0.18.5 in Prism once; the updater does not change launcher components.
+
 ## Passed
 
 - All 18 public release assets downloaded without GitHub authentication and matched

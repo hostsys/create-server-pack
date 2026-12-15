@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "testing-2026-12-14-r2-metadata4",
+  "version": "testing-2026-12-14-r2-metadata5",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -167,7 +167,8 @@
       "side": "client",
       "optional": true,
       "legacyHashes": [
-        "508d68b5152859f08a621cfaaca079eae5d4af2416707b6fa4028912d475c342"
+        "508d68b5152859f08a621cfaaca079eae5d4af2416707b6fa4028912d475c342",
+        "052146a6bf9d57d018dbb314e9c6ee8109bef554fb339bff1577fd010eed4f93"
       ]
     },
     {
@@ -177,7 +178,9 @@
       "url": "https://cdn.modrinth.com/data/KPsw5jDu/versions/Y2YtN7G7/colorwheel_patcher-fabric-1.0.5%2Bmc1.20.1.jar",
       "side": "client",
       "optional": true,
-      "legacyHashes": []
+      "legacyHashes": [
+        "ca1c60ce2d84ee7d58f42d46d0de3e3313b6ad271ce390739437bf05c325fab8"
+      ]
     },
     {
       "id": "connected-doors",
@@ -222,7 +225,9 @@
       "url": "https://cdn.modrinth.com/data/Xbc0uyRg/versions/HAqwA6X1/create-fabric-6.0.8.1%2Bbuild.1744-mc1.20.1.jar",
       "side": "both",
       "optional": false,
-      "legacyHashes": []
+      "legacyHashes": [
+        "34bd149e1175dc7985c062cdd2e82442fb3bfb7a9471f7f292aab0abef02ddca"
+      ]
     },
     {
       "id": "create_armor_trims",
@@ -351,7 +356,9 @@
       "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/6UnEfsRQ/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
       "side": "client",
       "optional": true,
-      "legacyHashes": []
+      "legacyHashes": [
+        "65c20588ef3cedd770e96f0f1c015841418a043811690455b33d5ebd8a8e137d"
+      ]
     },
     {
       "id": "door_knocking",
@@ -1264,7 +1271,8 @@
       "legacyHashes": [
         "44a7b50c8e13cd0b2c455fede39c5cc8adbc30dd4836c717463d4fb4f4bbda9b",
         "8e7e777288c5066f28e6fd31431ce52fa5bbc84c1369cae2a9cf72eb1df00a5e",
-        "73197cb00df20ac9c65fe8b2bdf258203d2c8fec1fdf50e394ec2ac2d39d53f6"
+        "73197cb00df20ac9c65fe8b2bdf258203d2c8fec1fdf50e394ec2ac2d39d53f6",
+        "4a2311ab1d7d42604b6789747aef1451589575e2e54fce243534a8664afd5225"
       ]
     },
     {
@@ -1498,6 +1506,6 @@
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
     "index.toml": "4e62a605d8450f411336379f6b94ddf765cae074e236970dbc165f1a828c54aa",
-    "pack.toml": "747a4ad67739b3e3d0fdf6ea65f2c36a71f95032e38c925a9cd0d37088692ebd"
+    "pack.toml": "86a89eaccdb3c27d872ddc60e0821246cbe1144acd7b8e669c8bf3cd3e395eff"
   }
 }

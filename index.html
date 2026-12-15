@@ -21,7 +21,9 @@
 <h2>Existing players</h2>
 <p>Keep your Prism instance.</p>
 <ol>
-<li>Download <a href="https://github.com/hostsys/create-server-pack/releases/download/testing-2026-12-14-r2/existing-instance-updater.zip">the updater ZIP</a> and close Minecraft.</li>
+<li>Close Minecraft. In Prism → Edit Instance → Version, select <strong>Fabric Loader</strong> →
+<strong>Change version</strong> → <strong>0.18.5</strong>. Keep Minecraft at 1.20.1.</li>
+<li>Download <a href="https://github.com/hostsys/create-server-pack/releases/download/testing-2026-12-14-r2/existing-instance-updater.zip">the updater ZIP</a>.</li>
 <li>Copy <code>pack-guard.jar</code>, <code>packwiz-installer-bootstrap.jar</code>,
 <code>packwiz-installer.jar</code>, and <code>toolchain.json</code> into your instance's Minecraft folder.</li>
 <li>In Prism → Edit Instance → Settings → Custom Commands, enable the override and
@@ -29,6 +31,7 @@ paste the command from <code>PRELAUNCH.txt</code> into <strong>Pre-launch</stron
 </ol>
 <p>Launch normally. Updates run automatically before Minecraft starts.
 If you already have a pre-launch command or see a version conflict, ask the server admin.</p>
+<p>The loader change is one-time; the updater manages mod JARs, not Prism components.</p>
 <p>Maps, waypoints, keybinds, settings, and saves are preserved.</p>
 
 <h2>New players</h2>
