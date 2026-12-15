@@ -1,6 +1,6 @@
 name = "Create Server Pack"
 author = "server operators"
-version = "testing-2026-12-14-r2-metadata1"
+version = "testing-2026-12-14-r2-metadata2"
 pack-format = "packwiz:1.1.0"
 
 [index]

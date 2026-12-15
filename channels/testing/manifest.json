@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "testing-2026-12-14-r2-metadata1",
+  "version": "testing-2026-12-14-r2-metadata2",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -65,7 +65,9 @@
       "url": "https://cdn.modrinth.com/data/Q2OqKxDG/versions/1soYKvDK/BetterAdvancements-Fabric-1.20.1-0.6.0.73.jar",
       "side": "both",
       "optional": false,
-      "legacyHashes": []
+      "legacyHashes": [
+        "2bf2a4e58fcd110df99f082c3ed192268b5f124b2fc08adeba31d6abdbfcfbeb"
+      ]
     },
     {
       "id": "betterthirdperson",
@@ -1486,6 +1488,6 @@
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
     "index.toml": "4e62a605d8450f411336379f6b94ddf765cae074e236970dbc165f1a828c54aa",
-    "pack.toml": "247786979abc22f7da4944438b320fb46ba0a722dc7bc184067a9c836a0db241"
+    "pack.toml": "62ccf1d7d61ef1f4617af92d33e1fc2babfa3f569cec1a3bac7ea6cc911cc24d"
   }
 }
