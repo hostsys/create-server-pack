@@ -1,0 +1,8 @@
+name = "improved_anvils"
+filename = "Improved_Anvils-1.0.3-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "54393f4c2b2b06af9e650d79cd0fbcc80c3c738b06051ffdb402efbc1dafefa0"
+url = "https://cdn.modrinth.com/data/xjFXbsyG/versions/icUJkjIt/Improved_Anvils-1.0.3-1.20.1.jar"

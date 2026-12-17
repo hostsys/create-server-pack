@@ -1,0 +1,8 @@
+name = "speedfovlimiter"
+filename = "SpeedFOVLimiter-1.0.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "6c6e10a9783b52d7e60f8a0921b8d5bd634d9518760623b14b9542ad75dbb68e"
+url = "https://cdn.modrinth.com/data/N3KGRXb0/versions/b5HPaRIq/SpeedFOVLimiter-1.0.1.jar"

@@ -1,0 +1,13 @@
+name = "armorchroma"
+filename = "armorchroma-1.2.6.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "37b72bbe309f5e0bc9b9050de916eb1d294c30503e43a83a27b258792c705d90"
+url = "https://cdn.modrinth.com/data/pJnbPs9G/versions/iat3A4y4/armorchroma-1.2.6.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"

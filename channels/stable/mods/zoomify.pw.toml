@@ -1,0 +1,13 @@
+name = "zoomify"
+filename = "Zoomify-2.14.6+1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "9c0d2b895aa809d43d3be8088e097c31b5e44e20037c2d2d8a193787291fb0e8"
+url = "https://cdn.modrinth.com/data/w7ThoJFB/versions/hWl13Hjr/Zoomify-2.14.6%2B1.20.1.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"

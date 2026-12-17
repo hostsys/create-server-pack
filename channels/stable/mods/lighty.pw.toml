@@ -1,0 +1,13 @@
+name = "lighty"
+filename = "lighty-fabric-2.1.3+1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "40c5171d742f2712a9fc04b289b5fb6354271dd66bd49936e517c7304edb752a"
+url = "https://cdn.modrinth.com/data/yjvKidNM/versions/tiE781mZ/lighty-fabric-2.1.3%2B1.20.1.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"

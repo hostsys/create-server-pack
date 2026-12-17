@@ -1,8 +1,8 @@
 name = "quad-mstv-mrailv"
-filename = "MoreRailVariants-1.0.4+1.20.1-Fabric.jar"
+filename = "MoreRailVariants-1.0.8+1.20.1-Fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "fa3d8504756cac4e8df9dc0e8a102c4d512e7d2fb01a7a7293a35c2b8de24f5a"
-url = "https://cdn.modrinth.com/data/KE9A103T/versions/pq4BksLI/MoreRailVariants-1.0.4%2B1.20.1-Fabric.jar"
+hash = "1a06384c5bd70613290a51dfc342b323fc651c496fba6735ead98bbe386bd4b6"
+url = "https://cdn.modrinth.com/data/KE9A103T/versions/wRxPb57n/MoreRailVariants-1.0.8%2B1.20.1-Fabric.jar"

@@ -1,0 +1,8 @@
+name = "create_armor_trims"
+filename = "create_armor_trims-1.20.1-2.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f1584d8a3eef5712a34ab7847d5db38acedf260aa0e826c5b86043dad4a6ee24"
+url = "https://cdn.modrinth.com/data/Q4F90RHI/versions/C9U99P99/create_armor_trims-1.20.1-2.0.1.jar"

@@ -1,0 +1,8 @@
+name = "watervision"
+filename = "watervision-FB-mc1.20.1-v0.1.0-alpha.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "abab97a9d61f4471ff6e4011ae077baf4cd4ff292781c317ea5b45b005030a9c"
+url = "https://cdn.modrinth.com/data/dGGbEGoV/versions/BclZMXef/watervision-FB-mc1.20.1-v0.1.0-alpha.jar"

@@ -1,0 +1,8 @@
+name = "betteradvancements"
+filename = "BetterAdvancements-Fabric-1.20.1-0.6.0.73.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "5d9b58d64c101c680d8bedea423cc1e689bcb4473bf07751579888f9e55676de"
+url = "https://cdn.modrinth.com/data/Q2OqKxDG/versions/1soYKvDK/BetterAdvancements-Fabric-1.20.1-0.6.0.73.jar"

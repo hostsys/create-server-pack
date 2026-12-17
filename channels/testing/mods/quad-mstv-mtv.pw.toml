@@ -1,8 +1,8 @@
 name = "quad-mstv-mtv"
-filename = "MoreTorchVariants-1.1.8+1.20.1-Fabric.jar"
+filename = "MoreTorchVariants-1.2.2+1.20.1-Fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "115d5d8e9e33f6ba41ccf4e7572ecb1a169b28b9fc3618e452313312f7db9869"
-url = "https://cdn.modrinth.com/data/SD0XUjSm/versions/9vaGSJ8Z/MoreTorchVariants-1.1.8%2B1.20.1-Fabric.jar"
+hash = "14b3c6c7b1a41e4ef4aa088678c435aea007d1e5e53be4d37d37271dbafb5100"
+url = "https://cdn.modrinth.com/data/SD0XUjSm/versions/MhWJ607E/MoreTorchVariants-1.2.2%2B1.20.1-Fabric.jar"

@@ -1,8 +1,8 @@
 name = "mstv-mfrv"
-filename = "MoreFishingRodVariants-1.0.4+1.20.1-Fabric.jar"
+filename = "MoreFishingRodVariants-1.1.2+1.20.1-Fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "20310f5d461b43758e77345262806e36d764cbbb750c560275b97e9e64a0ac00"
-url = "https://cdn.modrinth.com/data/J7YAdDyQ/versions/Jxwa5yLS/MoreFishingRodVariants-1.0.4%2B1.20.1-Fabric.jar"
+hash = "97023ab3b84a7459dc2e6cec149211bf7e15b63e56a0e66feb9e95daf26dd160"
+url = "https://cdn.modrinth.com/data/J7YAdDyQ/versions/Wi8tcqH8/MoreFishingRodVariants-1.1.2%2B1.20.1-Fabric.jar"

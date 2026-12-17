@@ -1,0 +1,8 @@
+name = "more_variants_core"
+filename = "MoreVariantsCore-1.0.3+1.20.1-Fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "470d5f781bed91353bf2aa5b68bb3db5716d93694b574bfb13a61d44ff8246c2"
+url = "https://cdn.modrinth.com/data/Oq6Ws6cs/versions/nQCjexk1/MoreVariantsCore-1.0.3%2B1.20.1-Fabric.jar"

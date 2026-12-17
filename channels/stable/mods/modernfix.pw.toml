@@ -1,0 +1,8 @@
+name = "modernfix"
+filename = "modernfix-fabric-5.25.1+mc1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a083577ec44246977cf15793c1de999291d136cda00bad049125b6ae0eabfa05"
+url = "https://cdn.modrinth.com/data/nmDcB62a/versions/fLFjab2A/modernfix-fabric-5.25.1%2Bmc1.20.1.jar"

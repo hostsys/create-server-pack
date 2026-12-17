@@ -1,0 +1,8 @@
+name = "vanillabackport"
+filename = "VanillaBackport-fabric-1.20.1-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c28f9b43f7ac16fe606e278066242547e4558f29f1458c3c864aa159de095b4b"
+url = "https://cdn.modrinth.com/data/6xwxDTgf/versions/SgvHEKg5/VanillaBackport-fabric-1.20.1-1.2.2.jar"

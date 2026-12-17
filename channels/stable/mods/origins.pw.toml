@@ -1,0 +1,8 @@
+name = "origins"
+filename = "Origins-1.20.1-1.10.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c022f72118f6fc26ce2888ba4d09f11b303b1c586a4fa565e7292ebf3b838adb"
+url = "https://cdn.modrinth.com/data/3BeIrqZR/versions/OdNHB7Bh/Origins-1.20.1-1.10.0.jar"

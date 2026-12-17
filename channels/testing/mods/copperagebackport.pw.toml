@@ -1,8 +1,0 @@
-name = "copperagebackport"
-filename = "copperagebackport-fabric-1.20.1-0.1.4.jar"
-side = "both"
-
-[download]
-hash-format = "sha256"
-hash = "7ca1a33cd6b715224ad827b2fd3b4cd3520c22cd8eb8102eb7ba7f321acf8df3"
-url = "https://cdn.modrinth.com/data/a1llHwl4/versions/TqXQZvqk/copperagebackport-fabric-1.20.1-0.1.4.jar"

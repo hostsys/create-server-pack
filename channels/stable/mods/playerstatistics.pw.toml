@@ -1,0 +1,8 @@
+name = "playerstatistics"
+filename = "playerstatistics-0.3.0+1.20.jar"
+side = "server"
+
+[download]
+hash-format = "sha256"
+hash = "5f215e40a038b7bcd05fda7a0b9d61fd39513a4a59043b609a00f62959e25d89"
+url = "https://cdn.modrinth.com/data/PztDP6Mf/versions/ZhxImpNx/playerstatistics-0.3.0%2B1.20.jar"

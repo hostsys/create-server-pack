@@ -1,0 +1,8 @@
+name = "sound_physics_perfected"
+filename = "sound_physics_perfected-1.12.0+1.20.1-fabric.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "344d6b45c92780e29d6427a913be6eb2f148c048f89a5bf7a4b3a4cf79ce21b9"
+url = "https://cdn.modrinth.com/data/KS6Hbu9Z/versions/uoKGqdk9/sound_physics_perfected-1.12.0%2B1.20.1-fabric.jar"

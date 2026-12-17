@@ -1,0 +1,8 @@
+name = "extrakeybinds"
+filename = "extrakeybinds-0.5.0+1.17-1.19.4.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "b25a2cbe80a2de1f6555a10e9bc3e992b64f5463ab16c0a0d01043c2b649d9df"
+url = "https://cdn.modrinth.com/data/6b2RpJpx/versions/G4UwAmju/extrakeybinds-0.5.0%2B1.17-1.19.4.jar"

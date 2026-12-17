@@ -1,0 +1,8 @@
+name = "railways"
+filename = "Steam_Rails-1.7.3+fabric-mc1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "1fcf3a2c856a874826996d6eab884b5fbff378ecc35ae808cbba0dbd02f92ad0"
+url = "https://cdn.modrinth.com/data/ZzjhlDgM/versions/eUas7aWK/Steam_Rails-1.7.3%2Bfabric-mc1.20.1.jar"

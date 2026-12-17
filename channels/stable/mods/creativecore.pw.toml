@@ -1,0 +1,8 @@
+name = "creativecore"
+filename = "CreativeCore_FABRIC_v2.12.34_mc1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "606ad29a74cbafd1370abe085476f56ba318d0dead83c77ae0740b87dd5c4b95"
+url = "https://cdn.modrinth.com/data/OsZiaDHq/versions/HoxFnPO8/CreativeCore_FABRIC_v2.12.34_mc1.20.1.jar"

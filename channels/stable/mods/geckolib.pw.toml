@@ -1,0 +1,8 @@
+name = "geckolib"
+filename = "geckolib-fabric-1.20.1-4.8.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "464b8f89b7d7c94dd5e0bd8d5a42c59fc55f3b8888f5da0b27772541a1815f77"
+url = "https://cdn.modrinth.com/data/8BmcQJ2H/versions/AXhbVyuq/geckolib-fabric-1.20.1-4.8.2.jar"

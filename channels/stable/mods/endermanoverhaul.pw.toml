@@ -1,0 +1,8 @@
+name = "endermanoverhaul"
+filename = "endermanoverhaul-fabric-1.20.1-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "4d967523b7ffcffe6acd0e995390a69dd9af5e6dd3e3573dd43ca42c32157bc0"
+url = "https://cdn.modrinth.com/data/Lq6ojcWv/versions/4oiJql9P/endermanoverhaul-fabric-1.20.1-1.0.4.jar"

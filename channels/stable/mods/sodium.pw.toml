@@ -1,0 +1,13 @@
+name = "sodium"
+filename = "sodium-fabric-0.5.13+mc1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "688c26029ce69f0b1f7cf936866656ca6723228ac46c4aef5b5f793b1e6abd22"
+url = "https://cdn.modrinth.com/data/AANobbMI/versions/OihdIimA/sodium-fabric-0.5.13%2Bmc1.20.1.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"

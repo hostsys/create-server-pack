@@ -1,0 +1,8 @@
+name = "ghosts"
+filename = "ghosts-fabric-1.20.1-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "6efeafd9da5875c414350ca6c9217e653d1f2623667d2655c2babbaae5709b97"
+url = "https://cdn.modrinth.com/data/gJKLGvbS/versions/TEQktPn9/ghosts-fabric-1.20.1-1.2.2.jar"

@@ -1,0 +1,8 @@
+name = "elytraslot"
+filename = "elytraslot-fabric-6.4.4+1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "ba49a677be30a9b003c2889c5f1bec1db95f875802adb8ae659bd64d7cc3b24d"
+url = "https://cdn.modrinth.com/data/mSQF1NpT/versions/7w60aZYA/elytraslot-fabric-6.4.4%2B1.20.1.jar"

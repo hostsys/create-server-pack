@@ -1,0 +1,8 @@
+name = "cosmetic-armor"
+filename = "CosmeticArmor-1.20-1.6.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "72fd672fd7c25f9a8db49cf6c625c1b6af2acf4971a048d76e0db2557b898859"
+url = "https://cdn.modrinth.com/data/JrIYhb1P/versions/wPdj2uLD/CosmeticArmor-1.20-1.6.0.jar"

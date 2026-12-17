@@ -1,0 +1,13 @@
+name = "emojiful"
+filename = "Emojiful-Fabric-1.20.1-4.2.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "25eeb44a7ec2618b8eda6122d8d57d35c66ebe1c1fa8a1421a49f9764f77ca57"
+url = "https://cdn.modrinth.com/data/72GXx2MO/versions/ELIJcdMH/Emojiful-Fabric-1.20.1-4.2.0.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"

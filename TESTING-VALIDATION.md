@@ -1,4 +1,6 @@
-# Testing r2: public download and updater validation
+# Historical record: testing r2
+
+For the current release, see [Release checks](VALIDATION.md).
 
 Checked 2026-12-14 for the immutable prerelease
 [`testing-2026-12-14-r2`](https://github.com/hostsys/create-server-pack/releases/tag/testing-2026-12-14-r2).

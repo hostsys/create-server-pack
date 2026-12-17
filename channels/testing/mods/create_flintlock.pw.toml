@@ -1,8 +1,8 @@
 name = "create_flintlock"
-filename = "create-gunsmithing-fabric-0.16.0.jar"
+filename = "create-gunsmithing-fabric-0.16.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "99519aa11c0a96af1c6d8d7241cb9e76f224fcb8b5c2da1ed5e684613fb8ba9e"
-url = "https://github.com/hostsys/create-server-pack/releases/download/testing-2026-12-14-r2/create-gunsmithing-fabric-0.16.0.jar"
+hash = "59d4d93e9ce810960937c8869cfd239d3f0d49740c11bcbdddff155bac5f7cc7"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-16/create-gunsmithing-fabric-0.16.2.jar"

@@ -1,0 +1,8 @@
+name = "create_vibrant_vaults"
+filename = "create_vibrant_vaults-0.3.2+1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "c1c9269de3857ac4e5fa91b201c0d13aeea2b7251bf9ad770f1c9bc927e87517"
+url = "https://cdn.modrinth.com/data/hddN8ksR/versions/jbFa5B0g/create_vibrant_vaults-0.3.2%2B1.20.1.jar"

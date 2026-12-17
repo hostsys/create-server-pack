@@ -1,0 +1,8 @@
+name = "minehop"
+filename = "minehop-lite-1.20.1-1.0.13.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a21ac0cc9e17512d941aa0eec30f041557473873085e71ff68cc55c097463a98"
+url = "https://github.com/hostsys/create-server-pack/releases/download/testing-2026-12-14-r2/minehop-lite-1.20.1-1.0.13.jar"

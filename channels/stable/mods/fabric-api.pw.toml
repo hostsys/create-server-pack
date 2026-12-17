@@ -1,0 +1,8 @@
+name = "fabric-api"
+filename = "fabric-api-0.92.11+1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "3278787c04ad636525b5c3400dff8302420f79279f6d51ce3edc0149060d12eb"
+url = "https://cdn.modrinth.com/data/P7dR8mSH/versions/xhLT3C5f/fabric-api-0.92.11%2B1.20.1.jar"

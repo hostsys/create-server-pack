@@ -1,0 +1,8 @@
+name = "luckperms"
+filename = "LuckPerms-Fabric-5.4.102.jar"
+side = "server"
+
+[download]
+hash-format = "sha256"
+hash = "ad9f6b3459224b5d88774263bd564215f7084c1f7503d15e0bb2c54aafc41582"
+url = "https://cdn.modrinth.com/data/Vebnzrzj/versions/7PNj6nCm/LuckPerms-Fabric-5.4.102.jar"

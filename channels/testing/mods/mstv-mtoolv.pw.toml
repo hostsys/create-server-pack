@@ -1,8 +1,8 @@
 name = "mstv-mtoolv"
-filename = "MoreToolVariants-1.1.2+1.20.1-Fabric.jar"
+filename = "MoreToolVariants-1.2.6+1.20.1-Fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "9174473b809b9e4c1b713cc97bb85b3f56557bc7a2828353160a6a9079d36383"
-url = "https://cdn.modrinth.com/data/kI2bVWDr/versions/plsTfiSL/MoreToolVariants-1.1.2%2B1.20.1-Fabric.jar"
+hash = "4a17675958a523edd994d16bd0b06f702cf59ae0697df9104d6235270c4e551c"
+url = "https://cdn.modrinth.com/data/kI2bVWDr/versions/W4mldBey/MoreToolVariants-1.2.6%2B1.20.1-Fabric.jar"

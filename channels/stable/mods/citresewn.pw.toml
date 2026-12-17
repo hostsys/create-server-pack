@@ -1,0 +1,8 @@
+name = "citresewn"
+filename = "citresewn-1.2.2+1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "1c5bb912a58b30ffabe554927903d8bf81f21fc922df6ba873fa37cb5881e903"
+url = "https://cdn.modrinth.com/data/otVJckYQ/versions/VzDTHJkq/citresewn-1.2.2%2B1.20.1.jar"

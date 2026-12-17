@@ -1,0 +1,8 @@
+name = "indium"
+filename = "indium-1.0.36+mc1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "8434d0abc8826e2540c26741fea45a1ab9d48f650746de282b36850fa1d01999"
+url = "https://cdn.modrinth.com/data/Orvt0mRa/versions/nQHYSjxO/indium-1.0.36%2Bmc1.20.1.jar"

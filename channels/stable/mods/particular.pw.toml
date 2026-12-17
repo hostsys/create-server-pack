@@ -1,0 +1,8 @@
+name = "particular"
+filename = "particular-1.1.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "c7ed60306572364383c71839d97523e2138b8e297aff22aaaafec9a334265dfe"
+url = "https://cdn.modrinth.com/data/B1CcCd9h/versions/19UWxtiZ/particular-1.1.1.jar"

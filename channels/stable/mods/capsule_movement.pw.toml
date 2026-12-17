@@ -1,0 +1,8 @@
+name = "capsule_movement"
+filename = "capsule-movement-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "8f6f97339de2c4849b934881b154476d90dcbcccaf358df783865669187c0f3a"
+url = "https://github.com/hostsys/create-server-pack/releases/download/testing-2026-12-14-r2/capsule-movement-1.0.1.jar"

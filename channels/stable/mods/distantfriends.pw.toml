@@ -1,0 +1,8 @@
+name = "distantfriends"
+filename = "DistantFriends-fabric-1.20.1-0.5.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "e720a0807bc44293f62a57fb2028ba425bec90b4ede02a99a18c9fe3fed3c384"
+url = "https://cdn.modrinth.com/data/CDaJ8xGu/versions/ElfqWcKI/DistantFriends-fabric-1.20.1-0.5.5.jar"

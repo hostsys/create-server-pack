@@ -101,11 +101,6 @@ hash = "dd6d14c5255e37d3a5183aae6906af6b155b92cd2a216a7ecbfb9972b398c265"
 metafile = true
 
 [[files]]
-file = "mods/copperagebackport.pw.toml"
-hash = "bb463a86ed6bc0c1fa8e63804390b24a6c34a92c4832a1e227e752811663bcfb"
-metafile = true
-
-[[files]]
 file = "mods/coroutil.pw.toml"
 hash = "f1af868724fbafd62f07b7ef0823a3708cec445d38122edc9198a4a3a2069335"
 metafile = true
@@ -127,7 +122,7 @@ metafile = true
 
 [[files]]
 file = "mods/create_flintlock.pw.toml"
-hash = "cf1648fd65d6acc61c275812dc1e5796dc3ecd4bde1b53cb2cceb6438801b3b2"
+hash = "ba2c0b99fd1d831a12f9dd3ed8b16f8859840b3ce1775491adc97784170332fe"
 metafile = true
 
 [[files]]
@@ -247,7 +242,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "94093ef09d5313902b24dc5e49becc9ff2cf8b923295c5de503a59debd3bfc68"
+hash = "e6b7609be20b55189b732d71a557a78f005c0d0252422c8250df0c96edc7676f"
 metafile = true
 
 [[files]]
@@ -411,6 +406,16 @@ hash = "312f3219c94336230a3c68c71d3943b8317a5a907d826bea8d44db43bb2eb05a"
 metafile = true
 
 [[files]]
+file = "mods/more_variants_core.pw.toml"
+hash = "59091572cbb2960d75e4d96c8a4d4eb0e01f99d00fa1b14169a073691b9eac95"
+metafile = true
+
+[[files]]
+file = "mods/more_variants_pale_oak_backport.pw.toml"
+hash = "a70b87834990bd7fa0aa17d69855ab45fa1459ffb14552e505cf7079c6160aa2"
+metafile = true
+
+[[files]]
 file = "mods/morebannerfeatures.pw.toml"
 hash = "eb1268d34319e263415792eb02fedfbea755ddf0843707bbf7726aeae898382d"
 metafile = true
@@ -427,32 +432,32 @@ metafile = true
 
 [[files]]
 file = "mods/mstv-base.pw.toml"
-hash = "8f73341b51cba773696fd5fcce830ce88e82555eb642a6ef6c0d6380da487b75"
+hash = "e3dfb0619151c1d28a59a7ff13c7cebe4d8957c1422d3b989258bf1d0c91d1ef"
 metafile = true
 
 [[files]]
 file = "mods/mstv-masv.pw.toml"
-hash = "ffe0e33488df893ed7375dba6d0ccff555a44532ebfd616e31429b1f318e2f22"
+hash = "d14dea089d67d3b10de852fc99d41bd6cf241712c7adcd821b1260800a46734c"
 metafile = true
 
 [[files]]
 file = "mods/mstv-mframev.pw.toml"
-hash = "8f90da7acdeb8f88dae3334681bd8cb59b620da8c2f7973bc692e47a841fbf46"
+hash = "ffd1c7ef482071280b143673448e736b6bb4ca5161bb993e7883dd3ad62ef7ca"
 metafile = true
 
 [[files]]
 file = "mods/mstv-mfrv.pw.toml"
-hash = "d8377e3d10edb50711f195d693fa22c774496ed363aba9d6c5b9d9991d281d0d"
+hash = "53f842d989409a02575c7c9c6be4cda07e825598a650d47947ab4957853d76ff"
 metafile = true
 
 [[files]]
 file = "mods/mstv-mtoolv.pw.toml"
-hash = "3e872d6da38619017fcf52141c256303c305e3cc8d8c5a1c2e77e7f2d726236a"
+hash = "5a8ef33d012b7a30e6403b2622f332e775787e3366fecff1fcbd43001a546327"
 metafile = true
 
 [[files]]
 file = "mods/mstv-mweaponv.pw.toml"
-hash = "7c65b8eb78e07a4aa6609ae01245f42643e92bfeedfb27ff9e5e65b4886e2411"
+hash = "59115d07a4061b42fb1442423b7697eeee8128abb738ebe1ab0e736c6d99b93f"
 metafile = true
 
 [[files]]
@@ -506,6 +511,11 @@ hash = "76f62bc904b27b8806b1ec1fbd47d92d7be6345f30e8b7130c2cf7db3462dfa6"
 metafile = true
 
 [[files]]
+file = "mods/platform.pw.toml"
+hash = "b292689edcd28dbb7d7abda63223ed198371616d31bf53a72b9c2a64b482d1e9"
+metafile = true
+
+[[files]]
 file = "mods/playercollars.pw.toml"
 hash = "1c8223a6f81a8f8dcdba2120f126b96c5cc712e70fd374cdcf7ab1f132ddefb1"
 metafile = true
@@ -527,12 +537,12 @@ metafile = true
 
 [[files]]
 file = "mods/quad-mstv-mrailv.pw.toml"
-hash = "1fba560c77e651a16a60d96100f847cde942f60667c789a55458190d4881509c"
+hash = "199de1fff8a631939b3dd9cd5d282443675851bfd153d6da9fbaeb575bd8190c"
 metafile = true
 
 [[files]]
 file = "mods/quad-mstv-mtv.pw.toml"
-hash = "1a9507563c5b8c07d08886fa9976d3d051f0cd329f9c84e5ef5d0cfe0b0d95e3"
+hash = "bf17e07504fe281e4e3c4fa6fb4cba8701c1717aab6f94ebd1dbe582e9b1e9a3"
 metafile = true
 
 [[files]]
@@ -611,11 +621,6 @@ hash = "6384ad965218402aed7ff86cbc10d88588f92fbca4dd97edbb27823e4b8a4df7"
 metafile = true
 
 [[files]]
-file = "mods/spears.pw.toml"
-hash = "6379a4e447343e3a3388f46db1c77c4201c12c0dd1804dad8c13054f4a5556ec"
-metafile = true
-
-[[files]]
 file = "mods/speedfovlimiter.pw.toml"
 hash = "e42bd237c2f6082d75d5ac276eb49d09a903cde646c39087dd3b3630397ebfce"
 metafile = true
@@ -656,6 +661,11 @@ hash = "e7fb7c45391c57d98448a226160faf17752d3f9dcb3a8a8519f7a4b96fa7128e"
 metafile = true
 
 [[files]]
+file = "mods/vanillabackport.pw.toml"
+hash = "afd73c536abb1f34485fafd1948995ac7ad060d90803d320e313f3503f5028fa"
+metafile = true
+
+[[files]]
 file = "mods/voicechat.pw.toml"
 hash = "f4e5b26f26e8cd04bf8f31e51b315d8c59b57931ca3cb8ae94d821d47b1918e9"
 metafile = true
@@ -687,7 +697,7 @@ metafile = true
 
 [[files]]
 file = "mods/weapon_wood_variants.pw.toml"
-hash = "1884de688fa4db06517e1a82e91b2898e38b8c4eebbadeda1c1282f971d3fc38"
+hash = "b014969ea39e63efbb8b3a1deb19c3a588e1ba2af379683473a4cf1467d0e178"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "sodiumoptionsapi"
+filename = "sodiumoptionsapi-fabric-1.0.10-1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "2e34c4ecac29d2ae363d433b5104aae986161e887252e145fa84a27d04761612"
+url = "https://cdn.modrinth.com/data/Es5v4eyq/versions/nww69hqs/sodiumoptionsapi-fabric-1.0.10-1.20.1.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"

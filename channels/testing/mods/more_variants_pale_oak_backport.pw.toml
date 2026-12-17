@@ -1,0 +1,8 @@
+name = "more_variants_pale_oak_backport"
+filename = "MoreVariantsPaleOakBackport-1.0.6+1.20.1-Fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "03eeab9cc0c982e9ba7c94b0cee4ed3dc9979709944ec8022aac9443a8f7afc5"
+url = "https://cdn.modrinth.com/data/vD5gEL9d/versions/yWyn5yng/MoreVariantsPaleOakBackport-1.0.6%2B1.20.1-Fabric.jar"

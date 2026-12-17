@@ -1,0 +1,8 @@
+name = "fabric-language-kotlin"
+filename = "fabric-language-kotlin-1.13.7+kotlin.2.2.21.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "77951963edd5d7d37ee4f174e37d46a871e45b973426f3b49d6725c819b4b8f2"
+url = "https://cdn.modrinth.com/data/Ha28R6CL/versions/LcgnDDmT/fabric-language-kotlin-1.13.7%2Bkotlin.2.2.21.jar"

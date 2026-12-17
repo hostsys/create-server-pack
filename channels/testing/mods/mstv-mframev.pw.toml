@@ -1,8 +1,8 @@
 name = "mstv-mframev"
-filename = "MoreFrameVariants-1.2.0+1.20.1-Fabric.jar"
+filename = "MoreFrameVariants-1.2.9+1.20.1-Fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "5616c2ab506bee31d7e5966b3826f438c8e873cd87d93dea11d400bcf0dae2db"
-url = "https://cdn.modrinth.com/data/vwp1lXf8/versions/C3w2uxi4/MoreFrameVariants-1.2.0%2B1.20.1-Fabric.jar"
+hash = "151591b23ccbb2b450b7e08f2568207f50cf463419c0e3d5492db1d2791f7816"
+url = "https://cdn.modrinth.com/data/vwp1lXf8/versions/74uQj6R7/MoreFrameVariants-1.2.9%2B1.20.1-Fabric.jar"

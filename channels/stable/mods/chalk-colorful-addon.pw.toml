@@ -1,0 +1,8 @@
+name = "chalk-colorful-addon"
+filename = "chalk-colorful-addon-2.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "bf184e44ceb222e0831912acc2e26a17b7358e93162b60776dd646cf3780bbef"
+url = "https://cdn.modrinth.com/data/VPJS28NH/versions/gvVFiwqG/chalk-colorful-addon-2.1.1.jar"
