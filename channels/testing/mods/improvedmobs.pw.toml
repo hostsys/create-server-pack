@@ -1,0 +1,8 @@
+name = "improvedmobs"
+filename = "improvedmobs-1.20.1-1.13.7-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "7502e83c98d5e847add61085faf272502d73e7dc5ebd0649591d42006685ac3e"
+url = "https://cdn.modrinth.com/data/23MovWyi/versions/wqRKnx49/improvedmobs-1.20.1-1.13.7-fabric.jar"

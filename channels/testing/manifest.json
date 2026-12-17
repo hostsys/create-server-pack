@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "pack-2026-12-17",
+  "version": "pack-2026-12-17-mobs",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -570,6 +570,15 @@
       "filename": "Improved_Anvils-1.0.3-1.20.1.jar",
       "sha256": "54393f4c2b2b06af9e650d79cd0fbcc80c3c738b06051ffdb402efbc1dafefa0",
       "url": "https://cdn.modrinth.com/data/xjFXbsyG/versions/icUJkjIt/Improved_Anvils-1.0.3-1.20.1.jar",
+      "side": "both",
+      "optional": false,
+      "legacyHashes": []
+    },
+    {
+      "id": "improvedmobs",
+      "filename": "improvedmobs-1.20.1-1.13.7-fabric.jar",
+      "sha256": "7502e83c98d5e847add61085faf272502d73e7dc5ebd0649591d42006685ac3e",
+      "url": "https://cdn.modrinth.com/data/23MovWyi/versions/wqRKnx49/improvedmobs-1.20.1-1.13.7-fabric.jar",
       "side": "both",
       "optional": false,
       "legacyHashes": []
@@ -1227,6 +1236,15 @@
       "legacyHashes": []
     },
     {
+      "id": "tenshilib",
+      "filename": "tenshilib-1.20.1-1.7.6-fabric.jar",
+      "sha256": "002189ecb50aba56effc679b5adb48620e93bc4abcf279e2a1ec67682ae9ad11",
+      "url": "https://cdn.modrinth.com/data/P2rffivS/versions/FLaJvJmr/tenshilib-1.20.1-1.7.6-fabric.jar",
+      "side": "both",
+      "optional": false,
+      "legacyHashes": []
+    },
+    {
       "id": "trinkets",
       "filename": "trinkets-3.7.2.jar",
       "sha256": "a6f11a4206c1285cd260a60d9bfe9cefa9914d2190d08b3c52050f42044b53b3",
@@ -1300,9 +1318,9 @@
     },
     {
       "id": "weapon_wood_variants",
-      "filename": "sticky-glue-1.19.1.jar",
-      "sha256": "93e37df804d1ff10bf809256006c1b5d0cc4284b95d27b59fbb339211558c45d",
-      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-17/sticky-glue-1.19.1.jar",
+      "filename": "sticky-glue-1.19.2.jar",
+      "sha256": "92f94ec9c2c70d9c5490c8676da1ae5b2af6a5cd29a7e073f651c2374ce51374",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-17-mobs/sticky-glue-1.19.2.jar",
       "side": "both",
       "optional": false,
       "legacyHashes": [
@@ -1356,7 +1374,9 @@
         "caf75dd5b147636617976a4dab975287d5cfdfe92c721813ff26dc17c8852eca",
         "039c3532e0f6572651f2a387afc6e0af56c05bb5b190a17f3ff4192336b7950a",
         "19f5c4e5a2584017ac92ce40be9d9a1cf8b5d3a3c90659be7a2613ad9d8419d3",
-        "f8b0c3e8fc227201e6f65d692cdfb5861028c474c41e618d2c72f88ed44a7d73"
+        "f8b0c3e8fc227201e6f65d692cdfb5861028c474c41e618d2c72f88ed44a7d73",
+        "93e37df804d1ff10bf809256006c1b5d0cc4284b95d27b59fbb339211558c45d",
+        "c3d0d8140a7053e717c49b87de680594eb71940c318d8146fee6307d265fc0fe"
       ]
     },
     {
@@ -1503,6 +1523,7 @@
     "mods/horseman.pw.toml": "3edb4f90925a6a768abc8b82b1cdc08a604cb52247e4b27cb7bcf13f0540fa3c",
     "mods/immersive_paintings.pw.toml": "3e37bb9532f8f7293aa0fc5aa855fa756335de8b320a80f35a705185db0ca22a",
     "mods/improved_anvils.pw.toml": "0a067b013f93af52e91ff20f2283d5fd29b143fd8b63f898165a27da8bd6b4b6",
+    "mods/improvedmobs.pw.toml": "864eb9991b51c6b35da5880f0d0eef288f0129075787c2703a5cffb33dc186a0",
     "mods/indium.pw.toml": "40f4a7194db6c7d4df3383bc740f710b4d1392c7161a2da4edec8ad7c5f9b946",
     "mods/invisiblearmor.pw.toml": "1ea3caa4be6609a5188d59b5223b871a9987a8b7e1832c2dff658add6f1865e4",
     "mods/iris.pw.toml": "8caf81bb89eb1521a1081ae4fa960f721d0b7f89fc6fe62e687667b40f8bc487",
@@ -1573,6 +1594,7 @@
     "mods/supermartijn642configlib.pw.toml": "fb33c8febc0510cf6c264faf1a8dfcbfcd6f28182f64587806ba97c3e34a7bdd",
     "mods/sushi_bar.pw.toml": "8725e2c245e06a6f872b389dc98b4a25e750ca9f8ab27a1a876ea4a015c4e757",
     "mods/tabtps-fabric.pw.toml": "8be2b46e6bf511af378abe2814f9d09a07eb175eb4e29224b28f7d4428b4728a",
+    "mods/tenshilib.pw.toml": "fec2ad9e9b3a6e5d15e9a5d63705b3a8365137d19178e0987b0c38cabf2bc075",
     "mods/trinkets.pw.toml": "e7fb7c45391c57d98448a226160faf17752d3f9dcb3a8a8519f7a4b96fa7128e",
     "mods/vanillabackport.pw.toml": "afd73c536abb1f34485fafd1948995ac7ad060d90803d320e313f3503f5028fa",
     "mods/voicechat.pw.toml": "f4e5b26f26e8cd04bf8f31e51b315d8c59b57931ca3cb8ae94d821d47b1918e9",
@@ -1581,7 +1603,7 @@
     "mods/watermedia_youtube_plugin.pw.toml": "4e5afd3d1c43fc04d6adc204da6a35a355af5c361d6963f5d0704a47e2726b41",
     "mods/watervision.pw.toml": "f8ad936d9f087564616de85529eb9b5f18ea6b7be094405cf714cf973646ea32",
     "mods/watut.pw.toml": "8f5020a7a8dae4385530a73e0de22953ef83c30c8fc742f5778726af451d9057",
-    "mods/weapon_wood_variants.pw.toml": "dbe7bb4abfc219ff785d7320a25e90a2eea131f58a56b878afe9e4cf0fdddc9b",
+    "mods/weapon_wood_variants.pw.toml": "7cc4e91ffa1e2522e2396463ccd80efd371e528d78922e21f4abce0ca2030bfe",
     "mods/worldedit.pw.toml": "4ac0b860dd50c778ba57f451f614297e7952af63e07b272c89fa2c169b6dcd62",
     "mods/wthit.pw.toml": "c6d14bff0c374bff3b413774fbcb868c68b337654263235cad6802fc307a56ea",
     "mods/xaerominimap.pw.toml": "22f216e8e886e65d58fcccac71197da5c67b864e9fb35de28d518b952cf0ba83",
@@ -1591,8 +1613,8 @@
     "mods/yet_another_config_lib_v3.pw.toml": "9dbee8ff99e7320ee11f581372375ce81d773075b52e45c53557f2c526e664a3",
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
-    "index.toml": "8194c69673346763bddde85bb979b14b4e3f4dc6c9efd99233258bf7b387cecb",
-    "pack.toml": "ecea342bb1a67ba3fdde40d6e88c9e4f01fe5aa18b715755ba873931301acedd"
+    "index.toml": "62da3f25cf8e402e4b6b83572ff9ac6d4d26026aecafe66f9712ae620cd1c659",
+    "pack.toml": "58aff04f08fc37b48fa72cc1ad771a8ceba68667af3846f7e905877167a9ea7e"
   },
   "retired": [
     {

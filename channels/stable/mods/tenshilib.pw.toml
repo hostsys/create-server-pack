@@ -1,0 +1,8 @@
+name = "tenshilib"
+filename = "tenshilib-1.20.1-1.7.6-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "002189ecb50aba56effc679b5adb48620e93bc4abcf279e2a1ec67682ae9ad11"
+url = "https://cdn.modrinth.com/data/P2rffivS/versions/FLaJvJmr/tenshilib-1.20.1-1.7.6-fabric.jar"

@@ -306,6 +306,11 @@ hash = "0a067b013f93af52e91ff20f2283d5fd29b143fd8b63f898165a27da8bd6b4b6"
 metafile = true
 
 [[files]]
+file = "mods/improvedmobs.pw.toml"
+hash = "864eb9991b51c6b35da5880f0d0eef288f0129075787c2703a5cffb33dc186a0"
+metafile = true
+
+[[files]]
 file = "mods/indium.pw.toml"
 hash = "40f4a7194db6c7d4df3383bc740f710b4d1392c7161a2da4edec8ad7c5f9b946"
 metafile = true
@@ -656,6 +661,11 @@ hash = "8be2b46e6bf511af378abe2814f9d09a07eb175eb4e29224b28f7d4428b4728a"
 metafile = true
 
 [[files]]
+file = "mods/tenshilib.pw.toml"
+hash = "fec2ad9e9b3a6e5d15e9a5d63705b3a8365137d19178e0987b0c38cabf2bc075"
+metafile = true
+
+[[files]]
 file = "mods/trinkets.pw.toml"
 hash = "e7fb7c45391c57d98448a226160faf17752d3f9dcb3a8a8519f7a4b96fa7128e"
 metafile = true
@@ -697,7 +707,7 @@ metafile = true
 
 [[files]]
 file = "mods/weapon_wood_variants.pw.toml"
-hash = "dbe7bb4abfc219ff785d7320a25e90a2eea131f58a56b878afe9e4cf0fdddc9b"
+hash = "7cc4e91ffa1e2522e2396463ccd80efd371e528d78922e21f4abce0ca2030bfe"
 metafile = true
 
 [[files]]
