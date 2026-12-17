@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "pack-2026-12-16",
+  "version": "pack-2026-12-17",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -1300,12 +1300,13 @@
     },
     {
       "id": "weapon_wood_variants",
-      "filename": "sticky-glue-1.19.0.jar",
-      "sha256": "fded73e91b808542557e84295080c718f40cc52403330ef3b1ae06e8953dc32a",
-      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-16/sticky-glue-1.19.0.jar",
+      "filename": "sticky-glue-1.19.1.jar",
+      "sha256": "93e37df804d1ff10bf809256006c1b5d0cc4284b95d27b59fbb339211558c45d",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-17/sticky-glue-1.19.1.jar",
       "side": "both",
       "optional": false,
       "legacyHashes": [
+        "fded73e91b808542557e84295080c718f40cc52403330ef3b1ae06e8953dc32a",
         "159f698f6580b0c72e8c29a9916726828901fcfa881ac4eb2e45804e51f46339",
         "44a7b50c8e13cd0b2c455fede39c5cc8adbc30dd4836c717463d4fb4f4bbda9b",
         "8e7e777288c5066f28e6fd31431ce52fa5bbc84c1369cae2a9cf72eb1df00a5e",
@@ -1580,7 +1581,7 @@
     "mods/watermedia_youtube_plugin.pw.toml": "4e5afd3d1c43fc04d6adc204da6a35a355af5c361d6963f5d0704a47e2726b41",
     "mods/watervision.pw.toml": "f8ad936d9f087564616de85529eb9b5f18ea6b7be094405cf714cf973646ea32",
     "mods/watut.pw.toml": "8f5020a7a8dae4385530a73e0de22953ef83c30c8fc742f5778726af451d9057",
-    "mods/weapon_wood_variants.pw.toml": "b014969ea39e63efbb8b3a1deb19c3a588e1ba2af379683473a4cf1467d0e178",
+    "mods/weapon_wood_variants.pw.toml": "dbe7bb4abfc219ff785d7320a25e90a2eea131f58a56b878afe9e4cf0fdddc9b",
     "mods/worldedit.pw.toml": "4ac0b860dd50c778ba57f451f614297e7952af63e07b272c89fa2c169b6dcd62",
     "mods/wthit.pw.toml": "c6d14bff0c374bff3b413774fbcb868c68b337654263235cad6802fc307a56ea",
     "mods/xaerominimap.pw.toml": "22f216e8e886e65d58fcccac71197da5c67b864e9fb35de28d518b952cf0ba83",
@@ -1590,8 +1591,8 @@
     "mods/yet_another_config_lib_v3.pw.toml": "9dbee8ff99e7320ee11f581372375ce81d773075b52e45c53557f2c526e664a3",
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
-    "index.toml": "9ace71fad40cb3939da899f7f3055d77537f793d7f53a94ff13ca8b780663018",
-    "pack.toml": "e3949ae4a0f7e2ee4512b12b8114be005a8289b3bd92b0d879e9086961af1d98"
+    "index.toml": "8194c69673346763bddde85bb979b14b4e3f4dc6c9efd99233258bf7b387cecb",
+    "pack.toml": "ecea342bb1a67ba3fdde40d6e88c9e4f01fe5aa18b715755ba873931301acedd"
   },
   "retired": [
     {

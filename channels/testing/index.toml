@@ -697,7 +697,7 @@ metafile = true
 
 [[files]]
 file = "mods/weapon_wood_variants.pw.toml"
-hash = "b014969ea39e63efbb8b3a1deb19c3a588e1ba2af379683473a4cf1467d0e178"
+hash = "dbe7bb4abfc219ff785d7320a25e90a2eea131f58a56b878afe9e4cf0fdddc9b"
 metafile = true
 
 [[files]]
