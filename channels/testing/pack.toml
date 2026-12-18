@@ -1,12 +1,12 @@
 name = "Create Server Pack"
 author = "server operators"
-version = "pack-2026-12-17-mobs"
+version = "pack-2026-12-18-media"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "62da3f25cf8e402e4b6b83572ff9ac6d4d26026aecafe66f9712ae620cd1c659"
+hash = "de10d3377083a1faeabd14310049bb850d22e735c921fea995e364b9a366a96e"
 
 [versions]
 minecraft = "1.20.1"

@@ -1,8 +1,8 @@
 name = "watermedia_youtube_plugin"
-filename = "watermedia_youtube_plugin-2.1.2.jar"
-side = "client"
+filename = "watermedia-youtube-plugin-2.1.3+sticky.2.jar"
+side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "95c2841103b4d1e0c222f29b49d9500c0d5306772aa18c6eb11925be6ff7507e"
-url = "https://cdn.modrinth.com/data/P0w3IrnX/versions/rDtJujm2/watermedia_youtube_plugin-2.1.2.jar"
+hash = "91e04d5cb5d351cda08f03f2480125427114e7494155ef9eeb49de1aeacd3c0b"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-18-media/watermedia-youtube-plugin-2.1.3+sticky.2.jar"

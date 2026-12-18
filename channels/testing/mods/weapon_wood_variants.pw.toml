@@ -1,8 +1,8 @@
 name = "weapon_wood_variants"
-filename = "sticky-glue-1.19.2.jar"
+filename = "sticky-glue-1.19.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "92f94ec9c2c70d9c5490c8676da1ae5b2af6a5cd29a7e073f651c2374ce51374"
-url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-17-mobs/sticky-glue-1.19.2.jar"
+hash = "f99998629ea8886374c6cc4dcc48afc65abcb21012a24711fa0f9be9190d2bdb"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-18-media/sticky-glue-1.19.3.jar"

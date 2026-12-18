@@ -692,7 +692,7 @@ metafile = true
 
 [[files]]
 file = "mods/watermedia_youtube_plugin.pw.toml"
-hash = "4e5afd3d1c43fc04d6adc204da6a35a355af5c361d6963f5d0704a47e2726b41"
+hash = "e078c54b06a95442968512e568c32b0588be071fad44ffdccd42ffb4f9a73051"
 metafile = true
 
 [[files]]
@@ -707,7 +707,7 @@ metafile = true
 
 [[files]]
 file = "mods/weapon_wood_variants.pw.toml"
-hash = "7cc4e91ffa1e2522e2396463ccd80efd371e528d78922e21f4abce0ca2030bfe"
+hash = "79b0eee97625ef0913711d28efd5a39c8d2aec3b9c84e204f260a5e8f6172c20"
 metafile = true
 
 [[files]]
