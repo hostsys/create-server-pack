@@ -1,0 +1,8 @@
+name = "bar_connections_preview"
+filename = "create-client-fixes-1.0.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "478ea2de604229a469af8ac243c0dabbf2ba980aecd3e50a1a348b1f6a544080"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-18-client-fixes/create-client-fixes-1.0.0.jar"

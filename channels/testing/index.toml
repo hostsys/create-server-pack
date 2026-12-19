@@ -31,6 +31,11 @@ hash = "4bc0b006b0a2974cb5f4f9b2ceda478d3ab7b9f459edb259c554529441116a74"
 metafile = true
 
 [[files]]
+file = "mods/bar_connections_preview.pw.toml"
+hash = "35673fac2ef300749342afcb79e42960f8bc46a0fdfe42f01d696431c61226df"
+metafile = true
+
+[[files]]
 file = "mods/betteradvancements.pw.toml"
 hash = "a275644727125907514dc9b2c6b5c8d33cdc8fc694a64c27df36e903950bcdcf"
 metafile = true

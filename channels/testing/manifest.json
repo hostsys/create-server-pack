@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "pack-2026-12-18-power-loader",
+  "version": "pack-2026-12-18-client-fixes",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -57,6 +57,18 @@
       "side": "server",
       "optional": false,
       "legacyHashes": []
+    },
+    {
+      "id": "bar_connections_preview",
+      "filename": "create-client-fixes-1.0.0.jar",
+      "sha256": "478ea2de604229a469af8ac243c0dabbf2ba980aecd3e50a1a348b1f6a544080",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-18-client-fixes/create-client-fixes-1.0.0.jar",
+      "side": "client",
+      "optional": false,
+      "legacyHashes": [
+        "fe96df749c7c302147c4ceb410faecaf584ce2cc302b3232374acc7033ad1e6e",
+        "b4e68c772afb81fc491981b9f02a038e1c14c36f9ef7a138c04ed1903143ed56"
+      ]
     },
     {
       "id": "betteradvancements",
@@ -1500,6 +1512,7 @@
     "mods/armorchroma.pw.toml": "0e7d95356e380f054cbd284332efe17a68c2eeda09ade8dbcc506829a4a4a395",
     "mods/badpackets.pw.toml": "e29a0911e68262918590d902861e9bb696ce2caa1f6d4a468354797251489c8d",
     "mods/banhammer.pw.toml": "4bc0b006b0a2974cb5f4f9b2ceda478d3ab7b9f459edb259c554529441116a74",
+    "mods/bar_connections_preview.pw.toml": "35673fac2ef300749342afcb79e42960f8bc46a0fdfe42f01d696431c61226df",
     "mods/betteradvancements.pw.toml": "a275644727125907514dc9b2c6b5c8d33cdc8fc694a64c27df36e903950bcdcf",
     "mods/betterthirdperson.pw.toml": "cf6801d34f496428a1648893e4bfadf83bb78601e83482eaa48d6f9b61bd2894",
     "mods/bookshelf.pw.toml": "5effa242c0d8fdcb73efa817e7959c8d8a88b60621fb2de97f7aa3c61b5c241d",
@@ -1647,8 +1660,8 @@
     "mods/yet_another_config_lib_v3.pw.toml": "9dbee8ff99e7320ee11f581372375ce81d773075b52e45c53557f2c526e664a3",
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
-    "index.toml": "fb4d6406dcdd332fe7843c12282866910b19f4648eb3b1a282e383fe350807bf",
-    "pack.toml": "8b97b3113e7b482ccaf51b85a1ed27aba7c1ff3f96c446f191290ea061eb0d53"
+    "index.toml": "34d41fbd020ad1749cad25f1cfee82b377b33b7880e965eb7d8b88012a33971b",
+    "pack.toml": "ae4682ed8798887efd5565eac72502ae44c3c8539689efdb3ea3d6f29b38fe87"
   },
   "retired": [
     {
