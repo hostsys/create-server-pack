@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "pack-2026-12-18-media",
+  "version": "pack-2026-12-18-combat-oxidation",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -278,6 +278,18 @@
       "side": "client",
       "optional": false,
       "legacyHashes": []
+    },
+    {
+      "id": "createoxidized",
+      "filename": "create-oxidation-fabric-1.0.0-fabric.jar",
+      "sha256": "8daed604fcdc11aebf83dc94434f811553e68248a0ebdd93fef673805139f677",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-18-combat-oxidation/create-oxidation-fabric-1.0.0-fabric.jar",
+      "side": "both",
+      "optional": false,
+      "legacyHashes": [
+        "1e2d6c732a81c49fffbd14866c32ee541b6096dab398867acfa8000b7bbb4194",
+        "6e6ec143f48971f79e6ab03c1114ab7cfe34e5955d3d9838b818c7882aa22092"
+      ]
     },
     {
       "id": "createtransmission",
@@ -1321,9 +1333,9 @@
     },
     {
       "id": "weapon_wood_variants",
-      "filename": "sticky-glue-1.19.3.jar",
-      "sha256": "f99998629ea8886374c6cc4dcc48afc65abcb21012a24711fa0f9be9190d2bdb",
-      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-18-media/sticky-glue-1.19.3.jar",
+      "filename": "sticky-glue-1.19.4.jar",
+      "sha256": "4e0a2c3bca6daa58a0c3309f89802e87fa3aa872e5ad4253fdd1e18158fc0b58",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-18-combat-oxidation/sticky-glue-1.19.4.jar",
       "side": "both",
       "optional": false,
       "legacyHashes": [
@@ -1383,7 +1395,11 @@
         "92f94ec9c2c70d9c5490c8676da1ae5b2af6a5cd29a7e073f651c2374ce51374",
         "a0342fdea98ba7dc2ef3f5dc52f7e5d9bc5f47955959cc515538ffdf2a6fdc45",
         "6b4506e11c231c3693905d8a0639b77e769219b3c988a78faf86534f3686a85f",
-        "1beb2b9c417c1edd05e89bf0d7a22f290de3b3934cec006ef948e572fe2c4d67"
+        "1beb2b9c417c1edd05e89bf0d7a22f290de3b3934cec006ef948e572fe2c4d67",
+        "f99998629ea8886374c6cc4dcc48afc65abcb21012a24711fa0f9be9190d2bdb",
+        "7336de46e63440761291ca911320b5cd83ae6f564667831112c5aef14f55ea10",
+        "ce4ce1668634b983c5ae05e158a09215aa8c666d6b04ebe9c6395bcf17fea173",
+        "5709b9997cb19cdecb7117eb13fa59b1a32c30d75a32cb162031b0a23ca4e187"
       ]
     },
     {
@@ -1498,6 +1514,7 @@
     "mods/create_repair.pw.toml": "d701cd87dc5ff70f0d128f8c35aa6da3c8256ee484953ae4b5d1cc145ba96eed",
     "mods/create_vibrant_vaults.pw.toml": "0da7e71fbf3b9b3f044db977eea3ac1dcdf85c01c65e94f0beb835fb6ed5b5b5",
     "mods/createbetterfps.pw.toml": "7704f460126c796695f23bece74550e0245c5213970ae3c205de6174b5756482",
+    "mods/createoxidized.pw.toml": "69c2e994245eaa98577156a6f60d21624c9a1dadd55a20077a5e52162b6978be",
     "mods/createtransmission.pw.toml": "0bb9226501991367a8a66467477abecc66dc1a49faadd51033913105c8530519",
     "mods/creativecore.pw.toml": "2b9d88f1f9446509b41444e57981e7ecf667e5530be7f492751081b953c54d13",
     "mods/creeperoverhaul.pw.toml": "40ef2dea5f94518fc01c737c75415cb80158fd1c32763d5bf4f503da2bc46681",
@@ -1610,7 +1627,7 @@
     "mods/watermedia_youtube_plugin.pw.toml": "e078c54b06a95442968512e568c32b0588be071fad44ffdccd42ffb4f9a73051",
     "mods/watervision.pw.toml": "f8ad936d9f087564616de85529eb9b5f18ea6b7be094405cf714cf973646ea32",
     "mods/watut.pw.toml": "8f5020a7a8dae4385530a73e0de22953ef83c30c8fc742f5778726af451d9057",
-    "mods/weapon_wood_variants.pw.toml": "79b0eee97625ef0913711d28efd5a39c8d2aec3b9c84e204f260a5e8f6172c20",
+    "mods/weapon_wood_variants.pw.toml": "77424259cd40bf3823c9300f258b17397927b15f66651a3f645d70a3ffb47936",
     "mods/worldedit.pw.toml": "4ac0b860dd50c778ba57f451f614297e7952af63e07b272c89fa2c169b6dcd62",
     "mods/wthit.pw.toml": "c6d14bff0c374bff3b413774fbcb868c68b337654263235cad6802fc307a56ea",
     "mods/xaerominimap.pw.toml": "22f216e8e886e65d58fcccac71197da5c67b864e9fb35de28d518b952cf0ba83",
@@ -1620,8 +1637,8 @@
     "mods/yet_another_config_lib_v3.pw.toml": "9dbee8ff99e7320ee11f581372375ce81d773075b52e45c53557f2c526e664a3",
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
-    "index.toml": "de10d3377083a1faeabd14310049bb850d22e735c921fea995e364b9a366a96e",
-    "pack.toml": "d1b2ef54be58ba264f5efc259a363d5d369d65766bf699a75fd27b799754a9df"
+    "index.toml": "cafc0c0e922ff926d60f51f6e91119d3e272edf3618db3eb6b36127ab2ea2ebc",
+    "pack.toml": "e745e70533c7d64a750aeb9699aebdbc1177e3c45153769bf4fe4d58e776c6ce"
   },
   "retired": [
     {

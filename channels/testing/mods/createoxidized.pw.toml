@@ -1,0 +1,8 @@
+name = "createoxidized"
+filename = "create-oxidation-fabric-1.0.0-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "8daed604fcdc11aebf83dc94434f811553e68248a0ebdd93fef673805139f677"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-18-combat-oxidation/create-oxidation-fabric-1.0.0-fabric.jar"

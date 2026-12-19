@@ -1,12 +1,12 @@
 name = "Create Server Pack"
 author = "server operators"
-version = "pack-2026-12-18-media"
+version = "pack-2026-12-18-combat-oxidation"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "de10d3377083a1faeabd14310049bb850d22e735c921fea995e364b9a366a96e"
+hash = "cafc0c0e922ff926d60f51f6e91119d3e272edf3618db3eb6b36127ab2ea2ebc"
 
 [versions]
 minecraft = "1.20.1"

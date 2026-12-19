@@ -146,6 +146,11 @@ hash = "7704f460126c796695f23bece74550e0245c5213970ae3c205de6174b5756482"
 metafile = true
 
 [[files]]
+file = "mods/createoxidized.pw.toml"
+hash = "69c2e994245eaa98577156a6f60d21624c9a1dadd55a20077a5e52162b6978be"
+metafile = true
+
+[[files]]
 file = "mods/createtransmission.pw.toml"
 hash = "0bb9226501991367a8a66467477abecc66dc1a49faadd51033913105c8530519"
 metafile = true
@@ -707,7 +712,7 @@ metafile = true
 
 [[files]]
 file = "mods/weapon_wood_variants.pw.toml"
-hash = "79b0eee97625ef0913711d28efd5a39c8d2aec3b9c84e204f260a5e8f6172c20"
+hash = "77424259cd40bf3823c9300f258b17397927b15f66651a3f645d70a3ffb47936"
 metafile = true
 
 [[files]]
