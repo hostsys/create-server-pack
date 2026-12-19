@@ -131,6 +131,11 @@ hash = "5adc85193f1598819dca112dbb645c89f127110883c4ed8c8dc44ffa13f0f252"
 metafile = true
 
 [[files]]
+file = "mods/create_power_loader.pw.toml"
+hash = "d255a965489fcd8f629519e2a1f8ef6c755fcaf920871aeb10d9ec0b1b410612"
+metafile = true
+
+[[files]]
 file = "mods/create_repair.pw.toml"
 hash = "d701cd87dc5ff70f0d128f8c35aa6da3c8256ee484953ae4b5d1cc145ba96eed"
 metafile = true

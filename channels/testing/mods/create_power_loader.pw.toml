@@ -1,0 +1,8 @@
+name = "create_power_loader"
+filename = "create_power_loader-2.0.3-mc1.20.1-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d08d3f27b740dbae3310888b7f9c9a3c84a62dd6776d8e5c3f9ada55e84d645e"
+url = "https://mediafilez.forgecdn.net/files/8125/757/create_power_loader-2.0.3-mc1.20.1-fabric.jar"

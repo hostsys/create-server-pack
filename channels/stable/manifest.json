@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "pack-2026-12-18-combat-oxidation",
+  "version": "pack-2026-12-18-power-loader",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -248,6 +248,15 @@
       "filename": "create_oxidized-0.1.1+1.20.1.jar",
       "sha256": "a8a79b1f9286df17003c686c0d1f00d8f1467d9f72d0067de03191cc588d9907",
       "url": "https://cdn.modrinth.com/data/X9kjRZeX/versions/TtSEksvr/create_oxidized-0.1.1%2B1.20.1.jar",
+      "side": "both",
+      "optional": false,
+      "legacyHashes": []
+    },
+    {
+      "id": "create_power_loader",
+      "filename": "create_power_loader-2.0.3-mc1.20.1-fabric.jar",
+      "sha256": "d08d3f27b740dbae3310888b7f9c9a3c84a62dd6776d8e5c3f9ada55e84d645e",
+      "url": "https://mediafilez.forgecdn.net/files/8125/757/create_power_loader-2.0.3-mc1.20.1-fabric.jar",
       "side": "both",
       "optional": false,
       "legacyHashes": []
@@ -1511,6 +1520,7 @@
     "mods/create_armor_trims.pw.toml": "c2d20eca3c62517eafb8cb44a017ba80bd3668b7b4f9f0b83c98265782bc2135",
     "mods/create_flintlock.pw.toml": "ba2c0b99fd1d831a12f9dd3ed8b16f8859840b3ce1775491adc97784170332fe",
     "mods/create_oxidized.pw.toml": "5adc85193f1598819dca112dbb645c89f127110883c4ed8c8dc44ffa13f0f252",
+    "mods/create_power_loader.pw.toml": "d255a965489fcd8f629519e2a1f8ef6c755fcaf920871aeb10d9ec0b1b410612",
     "mods/create_repair.pw.toml": "d701cd87dc5ff70f0d128f8c35aa6da3c8256ee484953ae4b5d1cc145ba96eed",
     "mods/create_vibrant_vaults.pw.toml": "0da7e71fbf3b9b3f044db977eea3ac1dcdf85c01c65e94f0beb835fb6ed5b5b5",
     "mods/createbetterfps.pw.toml": "7704f460126c796695f23bece74550e0245c5213970ae3c205de6174b5756482",
@@ -1637,8 +1647,8 @@
     "mods/yet_another_config_lib_v3.pw.toml": "9dbee8ff99e7320ee11f581372375ce81d773075b52e45c53557f2c526e664a3",
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
-    "index.toml": "cafc0c0e922ff926d60f51f6e91119d3e272edf3618db3eb6b36127ab2ea2ebc",
-    "pack.toml": "e745e70533c7d64a750aeb9699aebdbc1177e3c45153769bf4fe4d58e776c6ce"
+    "index.toml": "fb4d6406dcdd332fe7843c12282866910b19f4648eb3b1a282e383fe350807bf",
+    "pack.toml": "8b97b3113e7b482ccaf51b85a1ed27aba7c1ff3f96c446f191290ea061eb0d53"
   },
   "retired": [
     {
