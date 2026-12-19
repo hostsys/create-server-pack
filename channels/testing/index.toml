@@ -32,7 +32,7 @@ metafile = true
 
 [[files]]
 file = "mods/bar_connections_preview.pw.toml"
-hash = "35673fac2ef300749342afcb79e42960f8bc46a0fdfe42f01d696431c61226df"
+hash = "cae27d49ee89ce3d55b182c5e63abd37c44a54e8b2b3a31d186fb05376b12008"
 metafile = true
 
 [[files]]

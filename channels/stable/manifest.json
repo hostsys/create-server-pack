@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "pack-2026-12-18-client-fixes",
+  "version": "pack-2026-12-19-armor-hud",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -60,14 +60,15 @@
     },
     {
       "id": "bar_connections_preview",
-      "filename": "create-client-fixes-1.0.0.jar",
-      "sha256": "478ea2de604229a469af8ac243c0dabbf2ba980aecd3e50a1a348b1f6a544080",
-      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-18-client-fixes/create-client-fixes-1.0.0.jar",
+      "filename": "create-client-fixes-1.0.1.jar",
+      "sha256": "75c8d64d7da88436fed9320dee59579b894759a912d654d7fe9d7dd74372b834",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-19-armor-hud/create-client-fixes-1.0.1.jar",
       "side": "client",
       "optional": false,
       "legacyHashes": [
         "fe96df749c7c302147c4ceb410faecaf584ce2cc302b3232374acc7033ad1e6e",
-        "b4e68c772afb81fc491981b9f02a038e1c14c36f9ef7a138c04ed1903143ed56"
+        "b4e68c772afb81fc491981b9f02a038e1c14c36f9ef7a138c04ed1903143ed56",
+        "478ea2de604229a469af8ac243c0dabbf2ba980aecd3e50a1a348b1f6a544080"
       ]
     },
     {
@@ -1512,7 +1513,7 @@
     "mods/armorchroma.pw.toml": "0e7d95356e380f054cbd284332efe17a68c2eeda09ade8dbcc506829a4a4a395",
     "mods/badpackets.pw.toml": "e29a0911e68262918590d902861e9bb696ce2caa1f6d4a468354797251489c8d",
     "mods/banhammer.pw.toml": "4bc0b006b0a2974cb5f4f9b2ceda478d3ab7b9f459edb259c554529441116a74",
-    "mods/bar_connections_preview.pw.toml": "35673fac2ef300749342afcb79e42960f8bc46a0fdfe42f01d696431c61226df",
+    "mods/bar_connections_preview.pw.toml": "cae27d49ee89ce3d55b182c5e63abd37c44a54e8b2b3a31d186fb05376b12008",
     "mods/betteradvancements.pw.toml": "a275644727125907514dc9b2c6b5c8d33cdc8fc694a64c27df36e903950bcdcf",
     "mods/betterthirdperson.pw.toml": "cf6801d34f496428a1648893e4bfadf83bb78601e83482eaa48d6f9b61bd2894",
     "mods/bookshelf.pw.toml": "5effa242c0d8fdcb73efa817e7959c8d8a88b60621fb2de97f7aa3c61b5c241d",
@@ -1660,8 +1661,8 @@
     "mods/yet_another_config_lib_v3.pw.toml": "9dbee8ff99e7320ee11f581372375ce81d773075b52e45c53557f2c526e664a3",
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
-    "index.toml": "34d41fbd020ad1749cad25f1cfee82b377b33b7880e965eb7d8b88012a33971b",
-    "pack.toml": "ae4682ed8798887efd5565eac72502ae44c3c8539689efdb3ea3d6f29b38fe87"
+    "index.toml": "b9f5fd2696e8381088071c461984bfac130fc70d8b99473b86de8bbfc2adc67f",
+    "pack.toml": "e44bcf4a924ca6593f3dd4b1952aa6b69c5edea304b8364b883ac863b35e155d"
   },
   "retired": [
     {
