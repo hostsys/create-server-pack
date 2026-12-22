@@ -227,7 +227,7 @@ metafile = true
 
 [[files]]
 file = "mods/dreamshift_pack_compat.pw.toml"
-hash = "f382906d8f5e5b36bfcd444f75e0d84a4ad71dbc688a4fd06e491e12bd80c78f"
+hash = "35be395dd41ba4e548697f3b04f88c2db1f6148c78e3f47aee222d50cb6f64e2"
 metafile = true
 
 [[files]]
@@ -352,7 +352,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive_portals_updated.pw.toml"
-hash = "4f248e98016ed2f7831f175ee05b97449ce8545612c2013470228b74fa7fcbf7"
+hash = "22a1ac381d0c707072f1a9e56d19dda82661ad33ea7d8c338c6fcde2a846e996"
 metafile = true
 
 [[files]]

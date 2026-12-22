@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "pack-2026-12-21-portals-updated",
+  "version": "pack-2026-12-21-portals-641",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -438,13 +438,14 @@
     },
     {
       "id": "dreamshift_pack_compat",
-      "filename": "dreamshift-pack-compat-0.1.1.jar",
-      "sha256": "82a695d027859756c1527600d9b96ade64ac52d503810c6d2bab070c61df4486",
-      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-dreamshift/dreamshift-pack-compat-0.1.1.jar",
+      "filename": "dreamshift-pack-compat-0.1.2-preview641.jar",
+      "sha256": "24190f4cb92ef242ecc627fd60780ee959a096ea45c8e5af156ab1b214ad4dd4",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-portals-641/dreamshift-pack-compat-0.1.2-preview641.jar",
       "side": "both",
       "optional": false,
       "legacyHashes": [
-        "af3a9d4231e8dba2ebbe60017aa77e91824a50b8ee40f5cc7f3cba7b42abf7a6"
+        "af3a9d4231e8dba2ebbe60017aa77e91824a50b8ee40f5cc7f3cba7b42abf7a6",
+        "82a695d027859756c1527600d9b96ade64ac52d503810c6d2bab070c61df4486"
       ]
     },
     {
@@ -670,12 +671,14 @@
     },
     {
       "id": "immersive_portals_updated",
-      "filename": "immersive-portals-updated-5.4.1-mc1.20.1-fabric.jar",
-      "sha256": "50badec473620ebf40df43ac4cf0fbc5dfd3f246fe63ac5d7083bedc7e398099",
-      "url": "https://cdn.modrinth.com/data/l1aT5XRx/versions/ZRPF1jBZ/immersive-portals-updated-5.4.1-mc1.20.1-fabric.jar",
+      "filename": "immersive-portals-updated-6.4.1-mc1.20.1-fabric-cca-fix.jar",
+      "sha256": "6f2da61765d020fc8f0099cd6f8affc5a5be6697a0afebe43ca47ea76bfdaa95",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-portals-641/immersive-portals-updated-6.4.1-mc1.20.1-fabric-cca-fix.jar",
       "side": "both",
       "optional": false,
-      "legacyHashes": []
+      "legacyHashes": [
+        "50badec473620ebf40df43ac4cf0fbc5dfd3f246fe63ac5d7083bedc7e398099"
+      ]
     },
     {
       "id": "improved_anvils",
@@ -1672,7 +1675,7 @@
     "mods/distantfriends.pw.toml": "b2f4c1077e4e6b66f6d2a0be6a1f737c042df65c6a6a40af4172c52c1006078b",
     "mods/door_knocking.pw.toml": "bc5dd26976c9261188b48d043d92398c426bcca115e61685d7fd3dddaa4ba0c9",
     "mods/dreamshift.pw.toml": "b616aa1106c96b6cec8953c4132074eebc907399baae00a67f2bc035bb5a79e6",
-    "mods/dreamshift_pack_compat.pw.toml": "f382906d8f5e5b36bfcd444f75e0d84a4ad71dbc688a4fd06e491e12bd80c78f",
+    "mods/dreamshift_pack_compat.pw.toml": "35be395dd41ba4e548697f3b04f88c2db1f6148c78e3f47aee222d50cb6f64e2",
     "mods/durabilitytooltip.pw.toml": "69912ab9b5344c30f963f3f0c6e3d6cbfbb99274bf3bebd0b72a4476beb066b2",
     "mods/egg-of-capitalism.pw.toml": "485ff43e74c7c8d2dd79588fa9133bd2ed3c024e48614b71df32b54015c31f11",
     "mods/elytraslot.pw.toml": "c1e3f59d7365edbaeaf218b9cd4b8161f1fd2e516ce36eba3ab1f80de719042a",
@@ -1697,7 +1700,7 @@
     "mods/horseman.pw.toml": "3edb4f90925a6a768abc8b82b1cdc08a604cb52247e4b27cb7bcf13f0540fa3c",
     "mods/immediatelyfast.pw.toml": "bc300d6fff4cd85701e85327ad1fc39dcf404a7b3a9a9b0ec386b14c345aef7e",
     "mods/immersive_paintings.pw.toml": "3e37bb9532f8f7293aa0fc5aa855fa756335de8b320a80f35a705185db0ca22a",
-    "mods/immersive_portals_updated.pw.toml": "4f248e98016ed2f7831f175ee05b97449ce8545612c2013470228b74fa7fcbf7",
+    "mods/immersive_portals_updated.pw.toml": "22a1ac381d0c707072f1a9e56d19dda82661ad33ea7d8c338c6fcde2a846e996",
     "mods/improved_anvils.pw.toml": "0a067b013f93af52e91ff20f2283d5fd29b143fd8b63f898165a27da8bd6b4b6",
     "mods/improvedmobs.pw.toml": "864eb9991b51c6b35da5880f0d0eef288f0129075787c2703a5cffb33dc186a0",
     "mods/indium.pw.toml": "40f4a7194db6c7d4df3383bc740f710b4d1392c7161a2da4edec8ad7c5f9b946",
@@ -1793,8 +1796,8 @@
     "mods/yet_another_config_lib_v3.pw.toml": "9dbee8ff99e7320ee11f581372375ce81d773075b52e45c53557f2c526e664a3",
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
-    "index.toml": "a682cc4c8e77dca06100e4bc9069776230487ca682d9070cfa26bce258c08454",
-    "pack.toml": "4fd4735a2cb38e21f26d7a19122ebec6f3240fb0345767663bbf13f4b7992f42"
+    "index.toml": "7463cba2ef445c8bcf468cc12e79e10ac7ee0557c2e5340c59d02d9e967e5015",
+    "pack.toml": "72095f988730179d3646a5dc89ff5ccc65ffe23ca544b35d41994e84257c5e62"
   },
   "retired": [
     {
