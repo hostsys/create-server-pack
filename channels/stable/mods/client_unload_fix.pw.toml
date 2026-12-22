@@ -1,0 +1,8 @@
+name = "client_unload_fix"
+filename = "client-unload-fix-0.1.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "dd3a475c719398729bbaf97dce06ea9217b0062b4245b842f5d54f66ae780443"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/client-unload-fix-0.1.2.jar"

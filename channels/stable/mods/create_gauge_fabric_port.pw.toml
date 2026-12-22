@@ -1,0 +1,8 @@
+name = "create_gauge_fabric_port"
+filename = "create-gauge-fabric-port-0.1.4.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "ad927ca6f03fd6cb8faa0661fd6d412ab2448c5066e646c47392e8ed0d678ec0"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/create-gauge-fabric-port-0.1.4.jar"

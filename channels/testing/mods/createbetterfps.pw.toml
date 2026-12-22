@@ -1,8 +1,8 @@
 name = "createbetterfps"
-filename = "CreateBetterFps-1.1.1.jar"
+filename = "CreateBetterFps-1.1.2+scopedlight.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha256"
-hash = "4ada473741e3f32e9c16920e26dcd3dd2c6b1b0fbcf7f4f5d020cdb907621416"
-url = "https://cdn.modrinth.com/data/lMYIHZNH/versions/BPMpyOz7/CreateBetterFps-1.1.1.jar"
+hash = "e3f5dab49961e57b7197215204467877112608cba970f33ab960178b4b27bb7f"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/CreateBetterFps-1.1.2+scopedlight.1.jar"

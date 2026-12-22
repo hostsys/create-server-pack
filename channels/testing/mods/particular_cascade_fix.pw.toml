@@ -1,0 +1,8 @@
+name = "particular_cascade_fix"
+filename = "particular-cascade-fix-0.2.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "985b5de9bff891f2eec8e833f8d7b1692094c2da7041029956e8974d497bb104"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/particular-cascade-fix-0.2.1.jar"

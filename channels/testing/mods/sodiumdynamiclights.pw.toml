@@ -1,8 +1,8 @@
 name = "sodiumdynamiclights"
-filename = "sodiumdynamiclights-fabric-1.0.10-1.20.1.jar"
+filename = "sodiumdynamiclights-fabric-1.0.9+clientfix.empty.d3d2.2-1.20.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha256"
-hash = "9de7f31d4e44d8564c31cdbf51a03042a8092f4c7a502f84934017cee3597dde"
-url = "https://cdn.modrinth.com/data/PxQSWIcD/versions/EYnKyLWV/sodiumdynamiclights-fabric-1.0.10-1.20.1.jar"
+hash = "fc27419b4e214b66dc10c0b8c3b0a5556a52ee7877a6102b8d5cb6c1d17795e6"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/sodiumdynamiclights-fabric-1.0.9+clientfix.empty.d3d2.2-1.20.1.jar"

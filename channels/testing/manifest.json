@@ -1,9 +1,18 @@
 {
   "format": 1,
-  "version": "pack-2026-12-19-armor-hud",
+  "version": "pack-2026-12-21-client-performance",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
+    {
+      "id": "apoli_absent_power_cache",
+      "filename": "apoli-absent-power-cache-0.1.0.jar",
+      "sha256": "9dff575c3d3a3f793b40b14a838250283a23bd075161adf9cbf6546ab204f542",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/apoli-absent-power-cache-0.1.0.jar",
+      "side": "client",
+      "optional": false,
+      "legacyHashes": []
+    },
     {
       "id": "appleskin",
       "filename": "appleskin-fabric-mc1.20.1-2.5.1.jar",
@@ -164,6 +173,15 @@
       "legacyHashes": []
     },
     {
+      "id": "client_unload_fix",
+      "filename": "client-unload-fix-0.1.2.jar",
+      "sha256": "dd3a475c719398729bbaf97dce06ea9217b0062b4245b842f5d54f66ae780443",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/client-unload-fix-0.1.2.jar",
+      "side": "client",
+      "optional": false,
+      "legacyHashes": []
+    },
+    {
       "id": "cloth-config",
       "filename": "cloth-config-11.1.136-fabric.jar",
       "sha256": "844f49c339c8f3144e167ab21b7d0059f0d571054e26285a0749348da25c49fa",
@@ -174,14 +192,17 @@
     },
     {
       "id": "colorwheel",
-      "filename": "colorwheel-fabric-1.3.2+mc1.20.1.jar",
-      "sha256": "2bceb55c285149dada433dd119b567ef93790322846a6d41b3f0f730ad3d05a9",
-      "url": "https://cdn.modrinth.com/data/BzHgFoGz/versions/j1GrHcKH/colorwheel-fabric-1.3.2%2Bmc1.20.1.jar",
+      "filename": "colorwheel-fabric-1.3.3+mc1.20.1.meshdelete.3.jar",
+      "sha256": "2bf0a3fc597f0b392d2763ead36c9c92d114fe2161416b4ce3313d063e90af36",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/colorwheel-fabric-1.3.3+mc1.20.1.meshdelete.3.jar",
       "side": "client",
       "optional": true,
       "legacyHashes": [
+        "2bceb55c285149dada433dd119b567ef93790322846a6d41b3f0f730ad3d05a9",
         "508d68b5152859f08a621cfaaca079eae5d4af2416707b6fa4028912d475c342",
-        "052146a6bf9d57d018dbb314e9c6ee8109bef554fb339bff1577fd010eed4f93"
+        "052146a6bf9d57d018dbb314e9c6ee8109bef554fb339bff1577fd010eed4f93",
+        "df4faf3b06a1920c2ce6c88852ac11ba13456bfbe4648d7b12e7b03b789d2b59",
+        "d3cae49331eaa07c8ee38277db75af4b7808be603dcb7f9d5272ff99910b57f6"
       ]
     },
     {
@@ -257,6 +278,15 @@
       ]
     },
     {
+      "id": "create_gauge_fabric_port",
+      "filename": "create-gauge-fabric-port-0.1.4.jar",
+      "sha256": "ad927ca6f03fd6cb8faa0661fd6d412ab2448c5066e646c47392e8ed0d678ec0",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/create-gauge-fabric-port-0.1.4.jar",
+      "side": "client",
+      "optional": false,
+      "legacyHashes": []
+    },
+    {
       "id": "create_oxidized",
       "filename": "create_oxidized-0.1.1+1.20.1.jar",
       "sha256": "a8a79b1f9286df17003c686c0d1f00d8f1467d9f72d0067de03191cc588d9907",
@@ -294,12 +324,15 @@
     },
     {
       "id": "createbetterfps",
-      "filename": "CreateBetterFps-1.1.1.jar",
-      "sha256": "4ada473741e3f32e9c16920e26dcd3dd2c6b1b0fbcf7f4f5d020cdb907621416",
-      "url": "https://cdn.modrinth.com/data/lMYIHZNH/versions/BPMpyOz7/CreateBetterFps-1.1.1.jar",
+      "filename": "CreateBetterFps-1.1.2+scopedlight.1.jar",
+      "sha256": "e3f5dab49961e57b7197215204467877112608cba970f33ab960178b4b27bb7f",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/CreateBetterFps-1.1.2+scopedlight.1.jar",
       "side": "client",
       "optional": false,
-      "legacyHashes": []
+      "legacyHashes": [
+        "4ada473741e3f32e9c16920e26dcd3dd2c6b1b0fbcf7f4f5d020cdb907621416",
+        "ba9aa95754499760405f031a7ddd15d5d99674cee9ebca4d45b616c86ab1af2e"
+      ]
     },
     {
       "id": "createoxidized",
@@ -591,6 +624,15 @@
       "legacyHashes": []
     },
     {
+      "id": "immediatelyfast",
+      "filename": "ImmediatelyFast-Fabric-1.5.6+1.20.4.jar",
+      "sha256": "fba407e34bde23a88433af1ee20a485212aeb9e4dde838bb664d5f08330dd71e",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/Idc4tXPI/ImmediatelyFast-Fabric-1.5.6%2B1.20.4.jar",
+      "side": "client",
+      "optional": false,
+      "legacyHashes": []
+    },
+    {
       "id": "immersive_paintings",
       "filename": "immersive_paintings-0.6.8+1.20.1-fabric.jar",
       "sha256": "e3c6b53a71d26dfac2afcde97d9f6265c2625c6778fa1314fc22eff554a6ba80",
@@ -637,12 +679,14 @@
     },
     {
       "id": "iris",
-      "filename": "iris-1.7.6+mc1.20.1.jar",
-      "sha256": "9eb15e563e0c9ae6eff15b7863f8432dd290cf9f724c7373e9b15b14aa829ed5",
-      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/s5eFLITc/iris-1.7.6%2Bmc1.20.1.jar",
+      "filename": "iris-1.7.6+mc1.20.1-filter-query.1.jar",
+      "sha256": "a8eb87b9c8762a8bce1c3a5824e8717116e24e6aacc3e9df275740da5d03a61c",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/iris-1.7.6+mc1.20.1-filter-query.1.jar",
       "side": "client",
       "optional": true,
-      "legacyHashes": []
+      "legacyHashes": [
+        "9eb15e563e0c9ae6eff15b7863f8432dd290cf9f724c7373e9b15b14aa829ed5"
+      ]
     },
     {
       "id": "jamlib",
@@ -915,6 +959,15 @@
       ]
     },
     {
+      "id": "necronomicon",
+      "filename": "Necronomicon-Fabric-1.6.0+1.20.1.jar",
+      "sha256": "8239b393bfc5a7fd3209713745c88e6da13859cf3e64a36d175c7dc5a8519e60",
+      "url": "https://cdn.modrinth.com/data/P1Kv5EAO/versions/bgc6xYvl/Necronomicon-Fabric-1.6.0%2B1.20.1.jar",
+      "side": "client",
+      "optional": false,
+      "legacyHashes": []
+    },
+    {
       "id": "nemos-moreladdervariants",
       "filename": "NemosMoreLadderVariants-1.0.9+1.20.1-Fabric.jar",
       "sha256": "e31253b0cf598a8c767a531d91f6428f1a5ec0ff5e2a1f2b71b58de862bb70cc",
@@ -960,6 +1013,15 @@
       "legacyHashes": []
     },
     {
+      "id": "overflowingbars",
+      "filename": "OverflowingBars-v8.0.1-1.20.1-Fabric.jar",
+      "sha256": "7be2d39a702b02e8eb85a68390e4e0f9e3383f794956edc3147b4a830dd2e21e",
+      "url": "https://cdn.modrinth.com/data/XD7XOrAF/versions/oswQSU19/OverflowingBars-v8.0.1-1.20.1-Fabric.jar",
+      "side": "client",
+      "optional": false,
+      "legacyHashes": []
+    },
+    {
       "id": "owo",
       "filename": "owo-lib-0.11.2+1.20.jar",
       "sha256": "1c249c30d3e50bba5cb35e0c3acebf4bd5f969bd33402de2f3a6a619fd688d12",
@@ -982,6 +1044,15 @@
       "filename": "particular-1.1.1.jar",
       "sha256": "c7ed60306572364383c71839d97523e2138b8e297aff22aaaafec9a334265dfe",
       "url": "https://cdn.modrinth.com/data/B1CcCd9h/versions/19UWxtiZ/particular-1.1.1.jar",
+      "side": "client",
+      "optional": false,
+      "legacyHashes": []
+    },
+    {
+      "id": "particular_cascade_fix",
+      "filename": "particular-cascade-fix-0.2.1.jar",
+      "sha256": "985b5de9bff891f2eec8e833f8d7b1692094c2da7041029956e8974d497bb104",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/particular-cascade-fix-0.2.1.jar",
       "side": "client",
       "optional": false,
       "legacyHashes": []
@@ -1163,12 +1234,16 @@
     },
     {
       "id": "sodiumdynamiclights",
-      "filename": "sodiumdynamiclights-fabric-1.0.10-1.20.1.jar",
-      "sha256": "9de7f31d4e44d8564c31cdbf51a03042a8092f4c7a502f84934017cee3597dde",
-      "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/EYnKyLWV/sodiumdynamiclights-fabric-1.0.10-1.20.1.jar",
+      "filename": "sodiumdynamiclights-fabric-1.0.9+clientfix.empty.d3d2.2-1.20.1.jar",
+      "sha256": "fc27419b4e214b66dc10c0b8c3b0a5556a52ee7877a6102b8d5cb6c1d17795e6",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/sodiumdynamiclights-fabric-1.0.9+clientfix.empty.d3d2.2-1.20.1.jar",
       "side": "client",
       "optional": false,
-      "legacyHashes": []
+      "legacyHashes": [
+        "9de7f31d4e44d8564c31cdbf51a03042a8092f4c7a502f84934017cee3597dde",
+        "21546e1e4d30d9803b66c280bed9adebc19dbdbf60a541b2a5e83830a88fcbc7",
+        "4539c71875f5b7ea4c7609e698864ff18865a6baee223899fed93cac6ca1a6a6"
+      ]
     },
     {
       "id": "sodiumextras",
@@ -1198,10 +1273,10 @@
       "legacyHashes": []
     },
     {
-      "id": "sound_physics_perfected",
-      "filename": "sound_physics_perfected-1.12.0+1.20.1-fabric.jar",
-      "sha256": "344d6b45c92780e29d6427a913be6eb2f148c048f89a5bf7a4b3a4cf79ce21b9",
-      "url": "https://cdn.modrinth.com/data/KS6Hbu9Z/versions/uoKGqdk9/sound_physics_perfected-1.12.0%2B1.20.1-fabric.jar",
+      "id": "spark",
+      "filename": "spark-1.10.53-fabric.jar",
+      "sha256": "00c034e684fa4471b41539dc29a8d39cc6f22eb29b2fa423895efc978a391d2d",
+      "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/XGW2fviP/spark-1.10.53-fabric.jar",
       "side": "client",
       "optional": false,
       "legacyHashes": []
@@ -1443,6 +1518,15 @@
       "legacyHashes": []
     },
     {
+      "id": "xaero_optimizations",
+      "filename": "xaero_optimizations-1.0.0+1.20.1.jar",
+      "sha256": "66d4dbfe5150e3537d73bbca09e44ff7a6a2846d89464aee677710d6a3f957b9",
+      "url": "https://mediafilez.forgecdn.net/files/9073/945/xaero_optimizations-1.0.0%2B1.20.1.jar",
+      "side": "client",
+      "optional": false,
+      "legacyHashes": []
+    },
+    {
       "id": "xaerominimap",
       "filename": "Xaeros_Minimap_25.2.10_Fabric_1.20.jar",
       "sha256": "c9997d1efeee193911767eb7f3df355dd50be21d0d77dd1ff611bcbb59b69897",
@@ -1507,6 +1591,7 @@
     }
   ],
   "metadata": {
+    "mods/apoli_absent_power_cache.pw.toml": "4326d54effbd3a26981566427c470a5db9ff2eae53028a7d6a84b53d4a833daf",
     "mods/appleskin.pw.toml": "e628d9e83a1634bd0124aadf9f34a0378042e751e8985826e55f27eeb0e9b491",
     "mods/apugli.pw.toml": "0351b7f1dddceb7357d39fbd4dca1c075f8f0dac289ab2c678107f3b70bf7b53",
     "mods/architectury.pw.toml": "3eed6326ee692584c180e4e1e2fd0b4c2178b38c69932d80a560433d1b68c6a5",
@@ -1524,8 +1609,9 @@
     "mods/chalk-colorful-addon.pw.toml": "b07630bf2e79382cb3795c099e2163ddd8c914f4c8520f9971873ca23dc58a3e",
     "mods/chat_heads.pw.toml": "095712acbd456a355b58ff4f994341f238374dbd4cda03524da278297e3364ce",
     "mods/citresewn.pw.toml": "b7cfc4e82cd06e533e868af0039655f7b48c4e6f3ad35d0b510461e8145fa11c",
+    "mods/client_unload_fix.pw.toml": "a9aa08c211b9eecdb3e5a98de8c5c574142389f2e7689834b7570bde247ae714",
     "mods/cloth-config.pw.toml": "1af05c9a5c403d15cf1246ba156a817bec4c236addbb4e96ad24eae2f035c771",
-    "mods/colorwheel.pw.toml": "727497a857423a37aa3f2de81da2fa40117c1cce557d4f99be8f55f366b3ca93",
+    "mods/colorwheel.pw.toml": "9af364087bbb117d72af67a17631b0a7e8501bb35c97a2e0f4ef1a3eaa9bc43c",
     "mods/colorwheel_patcher.pw.toml": "b6a80001689251e129f8014793e57ed1215df08ec680643dcab0f37ea60455a1",
     "mods/connected-doors.pw.toml": "dd6d14c5255e37d3a5183aae6906af6b155b92cd2a216a7ecbfb9972b398c265",
     "mods/coroutil.pw.toml": "f1af868724fbafd62f07b7ef0823a3708cec445d38122edc9198a4a3a2069335",
@@ -1533,11 +1619,12 @@
     "mods/create.pw.toml": "5b94cf8c594b4b1677fdd7b47fc49d756d8fd945e59ae30926ce9aebb4ecac2e",
     "mods/create_armor_trims.pw.toml": "c2d20eca3c62517eafb8cb44a017ba80bd3668b7b4f9f0b83c98265782bc2135",
     "mods/create_flintlock.pw.toml": "ba2c0b99fd1d831a12f9dd3ed8b16f8859840b3ce1775491adc97784170332fe",
+    "mods/create_gauge_fabric_port.pw.toml": "65f59c56c76218a1fd1ca20b02a1724689c59b341d2cef10535fc9d2e603f444",
     "mods/create_oxidized.pw.toml": "5adc85193f1598819dca112dbb645c89f127110883c4ed8c8dc44ffa13f0f252",
     "mods/create_power_loader.pw.toml": "d255a965489fcd8f629519e2a1f8ef6c755fcaf920871aeb10d9ec0b1b410612",
     "mods/create_repair.pw.toml": "d701cd87dc5ff70f0d128f8c35aa6da3c8256ee484953ae4b5d1cc145ba96eed",
     "mods/create_vibrant_vaults.pw.toml": "0da7e71fbf3b9b3f044db977eea3ac1dcdf85c01c65e94f0beb835fb6ed5b5b5",
-    "mods/createbetterfps.pw.toml": "7704f460126c796695f23bece74550e0245c5213970ae3c205de6174b5756482",
+    "mods/createbetterfps.pw.toml": "641da354b32d712b223293e4ec870358d9daa8a5ce1862152fd3b3b0455615c9",
     "mods/createoxidized.pw.toml": "69c2e994245eaa98577156a6f60d21624c9a1dadd55a20077a5e52162b6978be",
     "mods/createtransmission.pw.toml": "0bb9226501991367a8a66467477abecc66dc1a49faadd51033913105c8530519",
     "mods/creativecore.pw.toml": "2b9d88f1f9446509b41444e57981e7ecf667e5530be7f492751081b953c54d13",
@@ -1569,12 +1656,13 @@
     "mods/global-datapack.pw.toml": "96eff034e0be00076130b42288e79f4497ffbd56815936c982e379ed5877eb8b",
     "mods/happy_ghast_legacy.pw.toml": "afafbf1a877dccc83cffc11992c6e1e8514ea6e45585a361bff1c1c99b0385ec",
     "mods/horseman.pw.toml": "3edb4f90925a6a768abc8b82b1cdc08a604cb52247e4b27cb7bcf13f0540fa3c",
+    "mods/immediatelyfast.pw.toml": "bc300d6fff4cd85701e85327ad1fc39dcf404a7b3a9a9b0ec386b14c345aef7e",
     "mods/immersive_paintings.pw.toml": "3e37bb9532f8f7293aa0fc5aa855fa756335de8b320a80f35a705185db0ca22a",
     "mods/improved_anvils.pw.toml": "0a067b013f93af52e91ff20f2283d5fd29b143fd8b63f898165a27da8bd6b4b6",
     "mods/improvedmobs.pw.toml": "864eb9991b51c6b35da5880f0d0eef288f0129075787c2703a5cffb33dc186a0",
     "mods/indium.pw.toml": "40f4a7194db6c7d4df3383bc740f710b4d1392c7161a2da4edec8ad7c5f9b946",
     "mods/invisiblearmor.pw.toml": "1ea3caa4be6609a5188d59b5223b871a9987a8b7e1832c2dff658add6f1865e4",
-    "mods/iris.pw.toml": "8caf81bb89eb1521a1081ae4fa960f721d0b7f89fc6fe62e687667b40f8bc487",
+    "mods/iris.pw.toml": "5b0beb90d6448e9175b136b3ff0bf3a0c129a12502001431a2389738e23fc82e",
     "mods/jamlib.pw.toml": "0fe1fb644c7dc07670626382a8859065266af5fcc290062fd549e1154f264abc",
     "mods/jei.pw.toml": "146a6618956ad992621d2beb4e7174b8601454edf28105c7a1dede07b0ca2af0",
     "mods/jeresources.pw.toml": "61867799f38ef4bf515771c4c200d86438c919e5c62e74b81e89170bad99d9ef",
@@ -1603,14 +1691,17 @@
     "mods/mstv-mfrv.pw.toml": "53f842d989409a02575c7c9c6be4cda07e825598a650d47947ab4957853d76ff",
     "mods/mstv-mtoolv.pw.toml": "5a8ef33d012b7a30e6403b2622f332e775787e3366fecff1fcbd43001a546327",
     "mods/mstv-mweaponv.pw.toml": "59115d07a4061b42fb1442423b7697eeee8128abb738ebe1ab0e736c6d99b93f",
+    "mods/necronomicon.pw.toml": "c3298b5eeca295248d4adb89d5a0bff5fe00d22a05048cdf4e49bb7610cb9041",
     "mods/nemos-moreladdervariants.pw.toml": "f946afd0885939bfb5d9df6340eb98d809aef01098000e19f24ac69c504350bb",
     "mods/nightlights.pw.toml": "93246ec950915e45525211b68cb6b2779b254d693fcb66bb9014cb9dc0e42706",
     "mods/nochatreports.pw.toml": "1223c4c5b2cd300110803af51c1752929bc6bbddd8603ee1e8bbb0c79a96c92f",
     "mods/nowheel.pw.toml": "9fd6cabc5d43e2afe30f86e945f5fab6389f6ef1d568eb06a20d094bd75df212",
     "mods/origins.pw.toml": "afa4670e7357477a42eb187e72749318c760883b9b7658936e739e46baaebea3",
+    "mods/overflowingbars.pw.toml": "d9104d30410fa437ed1c2e855f776d8b3b9dc58c62b5607c733a3cd1233cff7d",
     "mods/owo.pw.toml": "c37774848d072ef53ef78c2456bd600c1846251955419d7b6c3ea90a8c4db093",
     "mods/particlerain.pw.toml": "0b8c4b6ae48878bb151065c9182619122858c8f51c31f185cb59c48329120cee",
     "mods/particular.pw.toml": "5377ccd3dbc351d2b85c8839427dc603b6ffd9d1e7b83fe58836cc8d7e0b513e",
+    "mods/particular_cascade_fix.pw.toml": "a6e987ae5c5a1bf9eb52a27b53c8b1186efb4d9fadafa48ce72a0174d5c89388",
     "mods/pehkui.pw.toml": "14d6297a525dad65efc11753b5887f3a56e56bcedcf6e9e9eb5a606ab201f500",
     "mods/pickupnotifier.pw.toml": "76f62bc904b27b8806b1ec1fbd47d92d7be6345f30e8b7130c2cf7db3462dfa6",
     "mods/platform.pw.toml": "b292689edcd28dbb7d7abda63223ed198371616d31bf53a72b9c2a64b482d1e9",
@@ -1630,11 +1721,11 @@
     "mods/skinlayers3d.pw.toml": "61bc68cb664442b91412d6815a56485b8099ad80eee2b9b25a33a27cac969a96",
     "mods/smwyg.pw.toml": "df6950cf136cdcc21fed24fceb46e1cbf1d09b1c4c92b42151f08cf0d7e7c642",
     "mods/sodium.pw.toml": "06f6f4ec458f71e45ce68e4b9a22003eb421ffba89480a4a876164c7f6e2f98b",
-    "mods/sodiumdynamiclights.pw.toml": "5f1a0a31ce31d776e19dd82996d605782b5ee086a9c60a8c6c929b1cdbf72dd6",
+    "mods/sodiumdynamiclights.pw.toml": "d50360d5c10ee62c697d70c8fd4ff4b862f183ea74465dae0d630f31c0ec5a3c",
     "mods/sodiumextras.pw.toml": "b33a7d9c4a9dfca85a98b1ef07035a3879540a0426b0498900c7be05c1db4ea1",
     "mods/sodiumoptionsapi.pw.toml": "e2a15e9e0205e234da739b5be7295acec6204814e3bae6ee558ee2774831aed3",
     "mods/sort_it_out.pw.toml": "144cc8cfd08b8cf432dae4f2474c7dd62553813cdff6cb1a78d4ce7091c23a22",
-    "mods/sound_physics_perfected.pw.toml": "6384ad965218402aed7ff86cbc10d88588f92fbca4dd97edbb27823e4b8a4df7",
+    "mods/spark.pw.toml": "ee474fa28ab96f613e4cea6666cd11d7fed0219e99506ad9356bd9fe4668be55",
     "mods/speedfovlimiter.pw.toml": "e42bd237c2f6082d75d5ac276eb49d09a903cde646c39087dd3b3630397ebfce",
     "mods/sqlite-jdbc.pw.toml": "11a02f87a302319ddb13af5d1fbd2b1edf3cedad1d409917f969006c93dde328",
     "mods/styled-nicknames.pw.toml": "cdee17317d1d0394ed2ebcdfbba0565c35490ee6cb4bc8520a9043931a76cf6c",
@@ -1654,6 +1745,7 @@
     "mods/weapon_wood_variants.pw.toml": "77424259cd40bf3823c9300f258b17397927b15f66651a3f645d70a3ffb47936",
     "mods/worldedit.pw.toml": "4ac0b860dd50c778ba57f451f614297e7952af63e07b272c89fa2c169b6dcd62",
     "mods/wthit.pw.toml": "c6d14bff0c374bff3b413774fbcb868c68b337654263235cad6802fc307a56ea",
+    "mods/xaero_optimizations.pw.toml": "427d40e7e49dc6fb7d7d80f4ae23498175865a32238170a16bbc416b77ffb55a",
     "mods/xaerominimap.pw.toml": "22f216e8e886e65d58fcccac71197da5c67b864e9fb35de28d518b952cf0ba83",
     "mods/xaeroworldmap.pw.toml": "a75fcf54fca61bdae64418b8d85dbffc6a6ba025f748754b6426d357269fe60e",
     "mods/xercamusic.pw.toml": "1501c2641e13cc3389d16a813a5705c1ff7a5caf2e5785113fe463fc8252a027",
@@ -1661,8 +1753,8 @@
     "mods/yet_another_config_lib_v3.pw.toml": "9dbee8ff99e7320ee11f581372375ce81d773075b52e45c53557f2c526e664a3",
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
-    "index.toml": "b9f5fd2696e8381088071c461984bfac130fc70d8b99473b86de8bbfc2adc67f",
-    "pack.toml": "e44bcf4a924ca6593f3dd4b1952aa6b69c5edea304b8364b883ac863b35e155d"
+    "index.toml": "66da6f82b513b3fd8efa0838d8d29f5962068d9ee0726ee1102a5282be857fd1",
+    "pack.toml": "81ad20ff2c96367a6fa4f4eebe9c6a159fd95338fc2325b4cddca63a4607a9fa"
   },
   "retired": [
     {
@@ -1675,6 +1767,12 @@
       "id": "spears",
       "hashes": [
         "e9bb49cd77ae5ae5396a3f3c3a16736423637edba2d918ec032b67d61852981c"
+      ]
+    },
+    {
+      "id": "sound_physics_perfected",
+      "hashes": [
+        "344d6b45c92780e29d6427a913be6eb2f148c048f89a5bf7a4b3a4cf79ce21b9"
       ]
     }
   ]

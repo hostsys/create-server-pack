@@ -1,11 +1,11 @@
 name = "iris"
-filename = "iris-1.7.6+mc1.20.1.jar"
+filename = "iris-1.7.6+mc1.20.1-filter-query.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha256"
-hash = "9eb15e563e0c9ae6eff15b7863f8432dd290cf9f724c7373e9b15b14aa829ed5"
-url = "https://cdn.modrinth.com/data/YL57xq9U/versions/s5eFLITc/iris-1.7.6%2Bmc1.20.1.jar"
+hash = "a8eb87b9c8762a8bce1c3a5824e8717116e24e6aacc3e9df275740da5d03a61c"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/iris-1.7.6+mc1.20.1-filter-query.1.jar"
 
 [option]
 optional = true

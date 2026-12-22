@@ -1,0 +1,8 @@
+name = "apoli_absent_power_cache"
+filename = "apoli-absent-power-cache-0.1.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "9dff575c3d3a3f793b40b14a838250283a23bd075161adf9cbf6546ab204f542"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-client-performance/apoli-absent-power-cache-0.1.0.jar"

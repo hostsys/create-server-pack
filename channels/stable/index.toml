@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/apoli_absent_power_cache.pw.toml"
+hash = "4326d54effbd3a26981566427c470a5db9ff2eae53028a7d6a84b53d4a833daf"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "e628d9e83a1634bd0124aadf9f34a0378042e751e8985826e55f27eeb0e9b491"
 metafile = true
@@ -86,13 +91,18 @@ hash = "b7cfc4e82cd06e533e868af0039655f7b48c4e6f3ad35d0b510461e8145fa11c"
 metafile = true
 
 [[files]]
+file = "mods/client_unload_fix.pw.toml"
+hash = "a9aa08c211b9eecdb3e5a98de8c5c574142389f2e7689834b7570bde247ae714"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "1af05c9a5c403d15cf1246ba156a817bec4c236addbb4e96ad24eae2f035c771"
 metafile = true
 
 [[files]]
 file = "mods/colorwheel.pw.toml"
-hash = "727497a857423a37aa3f2de81da2fa40117c1cce557d4f99be8f55f366b3ca93"
+hash = "9af364087bbb117d72af67a17631b0a7e8501bb35c97a2e0f4ef1a3eaa9bc43c"
 metafile = true
 
 [[files]]
@@ -131,6 +141,11 @@ hash = "ba2c0b99fd1d831a12f9dd3ed8b16f8859840b3ce1775491adc97784170332fe"
 metafile = true
 
 [[files]]
+file = "mods/create_gauge_fabric_port.pw.toml"
+hash = "65f59c56c76218a1fd1ca20b02a1724689c59b341d2cef10535fc9d2e603f444"
+metafile = true
+
+[[files]]
 file = "mods/create_oxidized.pw.toml"
 hash = "5adc85193f1598819dca112dbb645c89f127110883c4ed8c8dc44ffa13f0f252"
 metafile = true
@@ -152,7 +167,7 @@ metafile = true
 
 [[files]]
 file = "mods/createbetterfps.pw.toml"
-hash = "7704f460126c796695f23bece74550e0245c5213970ae3c205de6174b5756482"
+hash = "641da354b32d712b223293e4ec870358d9daa8a5ce1862152fd3b3b0455615c9"
 metafile = true
 
 [[files]]
@@ -311,6 +326,11 @@ hash = "3edb4f90925a6a768abc8b82b1cdc08a604cb52247e4b27cb7bcf13f0540fa3c"
 metafile = true
 
 [[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "bc300d6fff4cd85701e85327ad1fc39dcf404a7b3a9a9b0ec386b14c345aef7e"
+metafile = true
+
+[[files]]
 file = "mods/immersive_paintings.pw.toml"
 hash = "3e37bb9532f8f7293aa0fc5aa855fa756335de8b320a80f35a705185db0ca22a"
 metafile = true
@@ -337,7 +357,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "8caf81bb89eb1521a1081ae4fa960f721d0b7f89fc6fe62e687667b40f8bc487"
+hash = "5b0beb90d6448e9175b136b3ff0bf3a0c129a12502001431a2389738e23fc82e"
 metafile = true
 
 [[files]]
@@ -481,6 +501,11 @@ hash = "59115d07a4061b42fb1442423b7697eeee8128abb738ebe1ab0e736c6d99b93f"
 metafile = true
 
 [[files]]
+file = "mods/necronomicon.pw.toml"
+hash = "c3298b5eeca295248d4adb89d5a0bff5fe00d22a05048cdf4e49bb7610cb9041"
+metafile = true
+
+[[files]]
 file = "mods/nemos-moreladdervariants.pw.toml"
 hash = "f946afd0885939bfb5d9df6340eb98d809aef01098000e19f24ac69c504350bb"
 metafile = true
@@ -506,6 +531,11 @@ hash = "afa4670e7357477a42eb187e72749318c760883b9b7658936e739e46baaebea3"
 metafile = true
 
 [[files]]
+file = "mods/overflowingbars.pw.toml"
+hash = "d9104d30410fa437ed1c2e855f776d8b3b9dc58c62b5607c733a3cd1233cff7d"
+metafile = true
+
+[[files]]
 file = "mods/owo.pw.toml"
 hash = "c37774848d072ef53ef78c2456bd600c1846251955419d7b6c3ea90a8c4db093"
 metafile = true
@@ -518,6 +548,11 @@ metafile = true
 [[files]]
 file = "mods/particular.pw.toml"
 hash = "5377ccd3dbc351d2b85c8839427dc603b6ffd9d1e7b83fe58836cc8d7e0b513e"
+metafile = true
+
+[[files]]
+file = "mods/particular_cascade_fix.pw.toml"
+hash = "a6e987ae5c5a1bf9eb52a27b53c8b1186efb4d9fadafa48ce72a0174d5c89388"
 metafile = true
 
 [[files]]
@@ -617,7 +652,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodiumdynamiclights.pw.toml"
-hash = "5f1a0a31ce31d776e19dd82996d605782b5ee086a9c60a8c6c929b1cdbf72dd6"
+hash = "d50360d5c10ee62c697d70c8fd4ff4b862f183ea74465dae0d630f31c0ec5a3c"
 metafile = true
 
 [[files]]
@@ -636,8 +671,8 @@ hash = "144cc8cfd08b8cf432dae4f2474c7dd62553813cdff6cb1a78d4ce7091c23a22"
 metafile = true
 
 [[files]]
-file = "mods/sound_physics_perfected.pw.toml"
-hash = "6384ad965218402aed7ff86cbc10d88588f92fbca4dd97edbb27823e4b8a4df7"
+file = "mods/spark.pw.toml"
+hash = "ee474fa28ab96f613e4cea6666cd11d7fed0219e99506ad9356bd9fe4668be55"
 metafile = true
 
 [[files]]
@@ -733,6 +768,11 @@ metafile = true
 [[files]]
 file = "mods/wthit.pw.toml"
 hash = "c6d14bff0c374bff3b413774fbcb868c68b337654263235cad6802fc307a56ea"
+metafile = true
+
+[[files]]
+file = "mods/xaero_optimizations.pw.toml"
+hash = "427d40e7e49dc6fb7d7d80f4ae23498175865a32238170a16bbc416b77ffb55a"
 metafile = true
 
 [[files]]
