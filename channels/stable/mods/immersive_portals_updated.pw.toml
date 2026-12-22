@@ -1,0 +1,8 @@
+name = "immersive_portals_updated"
+filename = "immersive-portals-updated-5.4.1-mc1.20.1-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "50badec473620ebf40df43ac4cf0fbc5dfd3f246fe63ac5d7083bedc7e398099"
+url = "https://cdn.modrinth.com/data/l1aT5XRx/versions/ZRPF1jBZ/immersive-portals-updated-5.4.1-mc1.20.1-fabric.jar"

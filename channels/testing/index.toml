@@ -56,6 +56,11 @@ hash = "5effa242c0d8fdcb73efa817e7959c8d8a88b60621fb2de97f7aa3c61b5c241d"
 metafile = true
 
 [[files]]
+file = "mods/c2me.pw.toml"
+hash = "8f827dc4449c98b2d3a925f68cfc478f0f06dff6c42817f4caca2d9b44197780"
+metafile = true
+
+[[files]]
 file = "mods/capsule_movement.pw.toml"
 hash = "18d4943f69010c576e85e2dcc838b91e2cb39e8ea2cd59ab9f5b73c050e90a67"
 metafile = true
@@ -346,8 +351,8 @@ hash = "3e37bb9532f8f7293aa0fc5aa855fa756335de8b320a80f35a705185db0ca22a"
 metafile = true
 
 [[files]]
-file = "mods/immersive_portals.pw.toml"
-hash = "d54f6ba6ee582c4c3cbb414498d871e09561afd4dfe3826789b2d9a98cc0e12a"
+file = "mods/immersive_portals_updated.pw.toml"
+hash = "4f248e98016ed2f7831f175ee05b97449ce8545612c2013470228b74fa7fcbf7"
 metafile = true
 
 [[files]]

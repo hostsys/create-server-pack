@@ -1,8 +1,0 @@
-name = "immersive_portals"
-filename = "immersive-portals-5.2.0-mc1.20.1-fabric.jar"
-side = "both"
-
-[download]
-hash-format = "sha256"
-hash = "e1a318c696a16158b93855da9d4fcd4f606fc6b1053f08328d013b9cf23fa76e"
-url = "https://cdn.modrinth.com/data/zJpHMkdD/versions/fSBijwCM/immersive-portals-5.2.0-mc1.20.1-fabric.jar"

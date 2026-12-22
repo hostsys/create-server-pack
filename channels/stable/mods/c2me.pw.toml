@@ -1,0 +1,8 @@
+name = "c2me"
+filename = "c2me-fabric-mc1.20.1-0.2.0+alpha.11.16.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "a6c0f7fbc1b2a62cafe72a967165caeef0fb671b7e0d377bd60fbb1e7f724cde"
+url = "https://cdn.modrinth.com/data/VSNURh3q/versions/s4WOiNtz/c2me-fabric-mc1.20.1-0.2.0%2Balpha.11.16.jar"
