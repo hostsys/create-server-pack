@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "pack-2026-12-21-client-performance",
+  "version": "pack-2026-12-21-no-distant-horizons",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -408,17 +408,6 @@
       "side": "both",
       "optional": false,
       "legacyHashes": []
-    },
-    {
-      "id": "distanthorizons",
-      "filename": "DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
-      "sha256": "a537a71171d935540b56b7598d0de2c106f6f5026336c713d89a1d9ea0ea14e3",
-      "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/6UnEfsRQ/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
-      "side": "client",
-      "optional": true,
-      "legacyHashes": [
-        "65c20588ef3cedd770e96f0f1c015841418a043811690455b33d5ebd8a8e137d"
-      ]
     },
     {
       "id": "door_knocking",
@@ -1633,7 +1622,6 @@
     "mods/crossbowenchants.pw.toml": "e4dc6ae1930b5c2ddcb18853b43a595a09b2255a7526908791274977a92a32e7",
     "mods/dark-loading-screen.pw.toml": "0f8a9627f3bc0abc7b1153f2b2b007b50c87a2dbf75d5ba55d3ea1fb8c1c6606",
     "mods/distantfriends.pw.toml": "b2f4c1077e4e6b66f6d2a0be6a1f737c042df65c6a6a40af4172c52c1006078b",
-    "mods/distanthorizons.pw.toml": "7ae8a676444cb9a6c27a84136100001b795b5940adf6341f28fc197bd5f505fa",
     "mods/door_knocking.pw.toml": "bc5dd26976c9261188b48d043d92398c426bcca115e61685d7fd3dddaa4ba0c9",
     "mods/durabilitytooltip.pw.toml": "69912ab9b5344c30f963f3f0c6e3d6cbfbb99274bf3bebd0b72a4476beb066b2",
     "mods/egg-of-capitalism.pw.toml": "485ff43e74c7c8d2dd79588fa9133bd2ed3c024e48614b71df32b54015c31f11",
@@ -1753,8 +1741,8 @@
     "mods/yet_another_config_lib_v3.pw.toml": "9dbee8ff99e7320ee11f581372375ce81d773075b52e45c53557f2c526e664a3",
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
-    "index.toml": "66da6f82b513b3fd8efa0838d8d29f5962068d9ee0726ee1102a5282be857fd1",
-    "pack.toml": "81ad20ff2c96367a6fa4f4eebe9c6a159fd95338fc2325b4cddca63a4607a9fa"
+    "index.toml": "90304b016ca2024d8ee96f6ec1a3456e8bafc60f974906132cbcd0996c561f23",
+    "pack.toml": "5a9cd39a75a44a574f6b081fa422ccb0fcf779b2196c8d1773da0921f6c79952"
   },
   "retired": [
     {
@@ -1773,6 +1761,13 @@
       "id": "sound_physics_perfected",
       "hashes": [
         "344d6b45c92780e29d6427a913be6eb2f148c048f89a5bf7a4b3a4cf79ce21b9"
+      ]
+    },
+    {
+      "id": "distanthorizons",
+      "hashes": [
+        "a537a71171d935540b56b7598d0de2c106f6f5026336c713d89a1d9ea0ea14e3",
+        "65c20588ef3cedd770e96f0f1c015841418a043811690455b33d5ebd8a8e137d"
       ]
     }
   ]

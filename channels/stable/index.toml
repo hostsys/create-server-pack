@@ -211,11 +211,6 @@ hash = "b2f4c1077e4e6b66f6d2a0be6a1f737c042df65c6a6a40af4172c52c1006078b"
 metafile = true
 
 [[files]]
-file = "mods/distanthorizons.pw.toml"
-hash = "7ae8a676444cb9a6c27a84136100001b795b5940adf6341f28fc197bd5f505fa"
-metafile = true
-
-[[files]]
 file = "mods/door_knocking.pw.toml"
 hash = "bc5dd26976c9261188b48d043d92398c426bcca115e61685d7fd3dddaa4ba0c9"
 metafile = true
