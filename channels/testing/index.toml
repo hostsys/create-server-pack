@@ -227,7 +227,7 @@ metafile = true
 
 [[files]]
 file = "mods/dreamshift_pack_compat.pw.toml"
-hash = "35be395dd41ba4e548697f3b04f88c2db1f6148c78e3f47aee222d50cb6f64e2"
+hash = "2dd760567ca977a7ae7ec54c0c9487b2df34c285c29776a2a1503a0de922c818"
 metafile = true
 
 [[files]]
