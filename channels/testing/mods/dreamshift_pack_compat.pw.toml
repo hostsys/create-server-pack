@@ -1,0 +1,8 @@
+name = "dreamshift_pack_compat"
+filename = "dreamshift-pack-compat-0.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "82a695d027859756c1527600d9b96ade64ac52d503810c6d2bab070c61df4486"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-dreamshift/dreamshift-pack-compat-0.1.1.jar"

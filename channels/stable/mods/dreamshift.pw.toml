@@ -1,0 +1,8 @@
+name = "dreamshift"
+filename = "dreamshift-0.2.2-hotfix-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "58a0cae7dc561ed46d52ee1ed44c06f68c1e1a07a58524d9a6935f54a4f3058c"
+url = "https://cdn.modrinth.com/data/sdQwPACz/versions/DtmppqM7/dreamshift-0.2.2-hotfix-fabric.jar"

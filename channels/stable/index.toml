@@ -216,6 +216,16 @@ hash = "bc5dd26976c9261188b48d043d92398c426bcca115e61685d7fd3dddaa4ba0c9"
 metafile = true
 
 [[files]]
+file = "mods/dreamshift.pw.toml"
+hash = "b616aa1106c96b6cec8953c4132074eebc907399baae00a67f2bc035bb5a79e6"
+metafile = true
+
+[[files]]
+file = "mods/dreamshift_pack_compat.pw.toml"
+hash = "f382906d8f5e5b36bfcd444f75e0d84a4ad71dbc688a4fd06e491e12bd80c78f"
+metafile = true
+
+[[files]]
 file = "mods/durabilitytooltip.pw.toml"
 hash = "69912ab9b5344c30f963f3f0c6e3d6cbfbb99274bf3bebd0b72a4476beb066b2"
 metafile = true
@@ -233,6 +243,11 @@ metafile = true
 [[files]]
 file = "mods/emojiful.pw.toml"
 hash = "6e13d50b0dfe989a041e5324539f2987ea31dfc72be2ab2880582054afee2c83"
+metafile = true
+
+[[files]]
+file = "mods/emotecraft.pw.toml"
+hash = "ffa07e2c226ea9ad29874869a4de9f01c957e283fa56685f0452557103ed7c0e"
 metafile = true
 
 [[files]]
@@ -328,6 +343,11 @@ metafile = true
 [[files]]
 file = "mods/immersive_paintings.pw.toml"
 hash = "3e37bb9532f8f7293aa0fc5aa855fa756335de8b320a80f35a705185db0ca22a"
+metafile = true
+
+[[files]]
+file = "mods/immersive_portals.pw.toml"
+hash = "d54f6ba6ee582c4c3cbb414498d871e09561afd4dfe3826789b2d9a98cc0e12a"
 metafile = true
 
 [[files]]
