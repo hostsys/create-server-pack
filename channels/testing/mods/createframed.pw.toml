@@ -1,0 +1,8 @@
+name = "createframed"
+filename = "createframed-1.7.3+1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "aa0b5f9a7b9d045aa1c1df06d2dc294add8e58ad3b0aaac25a14d28e22579065"
+url = "https://cdn.modrinth.com/data/15fFZ3f4/versions/IPl2ZzII/createframed-1.7.3%2B1.20.1.jar"

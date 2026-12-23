@@ -804,3 +804,13 @@ metafile = true
 file = "mods/zoomify.pw.toml"
 hash = "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe"
 metafile = true
+
+[[files]]
+file = "mods/createframed.pw.toml"
+hash = "decccf9d806fae0a36e130f570dc60ce7d8d19af3b5e42d66a2d28555ee79547"
+metafile = true
+
+[[files]]
+file = "mods/create_copper_and_zinc.pw.toml"
+hash = "48de8bd9e62bdc368f9eef7a12832d4a1e6bf3a50fc364d1f99932edbcba5ac8"
+metafile = true

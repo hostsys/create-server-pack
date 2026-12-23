@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "pack-2026-12-22-no-minimap",
+  "version": "pack-2026-12-23-create-addons",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -1578,6 +1578,24 @@
       "side": "client",
       "optional": true,
       "legacyHashes": []
+    },
+    {
+      "id": "createframed",
+      "filename": "createframed-1.7.3+1.20.1.jar",
+      "sha256": "aa0b5f9a7b9d045aa1c1df06d2dc294add8e58ad3b0aaac25a14d28e22579065",
+      "url": "https://cdn.modrinth.com/data/15fFZ3f4/versions/IPl2ZzII/createframed-1.7.3%2B1.20.1.jar",
+      "side": "both",
+      "optional": false,
+      "legacyHashes": []
+    },
+    {
+      "id": "create_copper_and_zinc",
+      "filename": "create_copper_and_zinc-1.6.0-fabric-1.20.1.jar",
+      "sha256": "da1f2df4e073602ffad7f235710a9b0321151de10c99c67b7b9aa779326bb081",
+      "url": "https://cdn.modrinth.com/data/aqYNR6rI/versions/zuDV9GQp/create_copper_and_zinc-1.6.0-fabric-1.20.1.jar",
+      "side": "both",
+      "optional": false,
+      "legacyHashes": []
     }
   ],
   "metadata": {
@@ -1742,8 +1760,10 @@
     "mods/yet_another_config_lib_v3.pw.toml": "9dbee8ff99e7320ee11f581372375ce81d773075b52e45c53557f2c526e664a3",
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
-    "index.toml": "049c438e83a8c4ff97f7bdbdbc3e059c233eba3ac7c23e1b1bbedbb423def556",
-    "pack.toml": "f878dd3706bb5121a70b13f01d9178f9bd33e1915a741085bdb62dbc73dc6cd7"
+    "mods/createframed.pw.toml": "decccf9d806fae0a36e130f570dc60ce7d8d19af3b5e42d66a2d28555ee79547",
+    "mods/create_copper_and_zinc.pw.toml": "48de8bd9e62bdc368f9eef7a12832d4a1e6bf3a50fc364d1f99932edbcba5ac8",
+    "index.toml": "d2891f571769b2a863bc284f4c0972cbef9a4296db6c57aa576fc3d9957dbb70",
+    "pack.toml": "0b11f0ac6892890704fc536ba4274cb7d46b6ecc5e7340a8a7f9b5b2db536145"
   },
   "retired": [
     {

@@ -1,0 +1,8 @@
+name = "create_copper_and_zinc"
+filename = "create_copper_and_zinc-1.6.0-fabric-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "da1f2df4e073602ffad7f235710a9b0321151de10c99c67b7b9aa779326bb081"
+url = "https://cdn.modrinth.com/data/aqYNR6rI/versions/zuDV9GQp/create_copper_and_zinc-1.6.0-fabric-1.20.1.jar"
