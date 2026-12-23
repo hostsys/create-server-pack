@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "pack-2026-12-22-no-dreamshift",
+  "version": "pack-2026-12-22-no-minimap",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -1526,24 +1526,6 @@
       "legacyHashes": []
     },
     {
-      "id": "xaero_optimizations",
-      "filename": "xaero_optimizations-1.0.0+1.20.1.jar",
-      "sha256": "66d4dbfe5150e3537d73bbca09e44ff7a6a2846d89464aee677710d6a3f957b9",
-      "url": "https://mediafilez.forgecdn.net/files/9073/945/xaero_optimizations-1.0.0%2B1.20.1.jar",
-      "side": "client",
-      "optional": false,
-      "legacyHashes": []
-    },
-    {
-      "id": "xaerominimap",
-      "filename": "Xaeros_Minimap_25.2.10_Fabric_1.20.jar",
-      "sha256": "c9997d1efeee193911767eb7f3df355dd50be21d0d77dd1ff611bcbb59b69897",
-      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/1Knv1cKY/Xaeros_Minimap_25.2.10_Fabric_1.20.jar",
-      "side": "client",
-      "optional": true,
-      "legacyHashes": []
-    },
-    {
       "id": "xaeroworldmap",
       "filename": "XaerosWorldMap_1.39.12_Fabric_1.20.jar",
       "sha256": "be5cdd58d0fb4cc81b128435e050f1c7c290fdc3e4b48199cf2c727946887fd7",
@@ -1754,16 +1736,14 @@
     "mods/weapon_wood_variants.pw.toml": "77424259cd40bf3823c9300f258b17397927b15f66651a3f645d70a3ffb47936",
     "mods/worldedit.pw.toml": "4ac0b860dd50c778ba57f451f614297e7952af63e07b272c89fa2c169b6dcd62",
     "mods/wthit.pw.toml": "c6d14bff0c374bff3b413774fbcb868c68b337654263235cad6802fc307a56ea",
-    "mods/xaero_optimizations.pw.toml": "427d40e7e49dc6fb7d7d80f4ae23498175865a32238170a16bbc416b77ffb55a",
-    "mods/xaerominimap.pw.toml": "22f216e8e886e65d58fcccac71197da5c67b864e9fb35de28d518b952cf0ba83",
     "mods/xaeroworldmap.pw.toml": "a75fcf54fca61bdae64418b8d85dbffc6a6ba025f748754b6426d357269fe60e",
     "mods/xercamusic.pw.toml": "1501c2641e13cc3389d16a813a5705c1ff7a5caf2e5785113fe463fc8252a027",
     "mods/xercapaint.pw.toml": "944725d04c1bb2a473d1aa9b5b02ad19f87017c90d84dcb910b7acb9d6c7c1da",
     "mods/yet_another_config_lib_v3.pw.toml": "9dbee8ff99e7320ee11f581372375ce81d773075b52e45c53557f2c526e664a3",
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
-    "index.toml": "32435ae8e148948acc5a3ffa5c74ff11496521263c976894a161d9f6049dd255",
-    "pack.toml": "145af0fc5aa81a77beeed492a6545edd9a71a4eefd8a308214a85fc74986d38e"
+    "index.toml": "049c438e83a8c4ff97f7bdbdbc3e059c233eba3ac7c23e1b1bbedbb423def556",
+    "pack.toml": "f878dd3706bb5121a70b13f01d9178f9bd33e1915a741085bdb62dbc73dc6cd7"
   },
   "retired": [
     {
@@ -1817,6 +1797,18 @@
       "hashes": [
         "50badec473620ebf40df43ac4cf0fbc5dfd3f246fe63ac5d7083bedc7e398099",
         "6f2da61765d020fc8f0099cd6f8affc5a5be6697a0afebe43ca47ea76bfdaa95"
+      ]
+    },
+    {
+      "id": "xaero_optimizations",
+      "hashes": [
+        "66d4dbfe5150e3537d73bbca09e44ff7a6a2846d89464aee677710d6a3f957b9"
+      ]
+    },
+    {
+      "id": "xaerominimap",
+      "hashes": [
+        "c9997d1efeee193911767eb7f3df355dd50be21d0d77dd1ff611bcbb59b69897"
       ]
     }
   ]

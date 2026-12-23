@@ -1,8 +1,0 @@
-name = "xaero_optimizations"
-filename = "xaero_optimizations-1.0.0+1.20.1.jar"
-side = "client"
-
-[download]
-hash-format = "sha256"
-hash = "66d4dbfe5150e3537d73bbca09e44ff7a6a2846d89464aee677710d6a3f957b9"
-url = "https://mediafilez.forgecdn.net/files/9073/945/xaero_optimizations-1.0.0%2B1.20.1.jar"

@@ -776,16 +776,6 @@ hash = "c6d14bff0c374bff3b413774fbcb868c68b337654263235cad6802fc307a56ea"
 metafile = true
 
 [[files]]
-file = "mods/xaero_optimizations.pw.toml"
-hash = "427d40e7e49dc6fb7d7d80f4ae23498175865a32238170a16bbc416b77ffb55a"
-metafile = true
-
-[[files]]
-file = "mods/xaerominimap.pw.toml"
-hash = "22f216e8e886e65d58fcccac71197da5c67b864e9fb35de28d518b952cf0ba83"
-metafile = true
-
-[[files]]
 file = "mods/xaeroworldmap.pw.toml"
 hash = "a75fcf54fca61bdae64418b8d85dbffc6a6ba025f748754b6426d357269fe60e"
 metafile = true
