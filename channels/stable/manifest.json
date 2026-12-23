@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "pack-2026-12-21-portal-login-fix",
+  "version": "pack-2026-12-22-no-dreamshift",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -69,15 +69,16 @@
     },
     {
       "id": "bar_connections_preview",
-      "filename": "create-client-fixes-1.0.1.jar",
-      "sha256": "75c8d64d7da88436fed9320dee59579b894759a912d654d7fe9d7dd74372b834",
-      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-19-armor-hud/create-client-fixes-1.0.1.jar",
+      "filename": "create-client-fixes-1.0.2.jar",
+      "sha256": "a595ac7fa7135693ff3a33dad99d2633edee87da36229d75065db51205a1ccea",
+      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-22-no-dreamshift/create-client-fixes-1.0.2.jar",
       "side": "client",
       "optional": false,
       "legacyHashes": [
         "fe96df749c7c302147c4ceb410faecaf584ce2cc302b3232374acc7033ad1e6e",
         "b4e68c772afb81fc491981b9f02a038e1c14c36f9ef7a138c04ed1903143ed56",
-        "478ea2de604229a469af8ac243c0dabbf2ba980aecd3e50a1a348b1f6a544080"
+        "478ea2de604229a469af8ac243c0dabbf2ba980aecd3e50a1a348b1f6a544080",
+        "75c8d64d7da88436fed9320dee59579b894759a912d654d7fe9d7dd74372b834"
       ]
     },
     {
@@ -428,28 +429,6 @@
       "legacyHashes": []
     },
     {
-      "id": "dreamshift",
-      "filename": "dreamshift-0.2.2-hotfix-fabric.jar",
-      "sha256": "58a0cae7dc561ed46d52ee1ed44c06f68c1e1a07a58524d9a6935f54a4f3058c",
-      "url": "https://cdn.modrinth.com/data/sdQwPACz/versions/DtmppqM7/dreamshift-0.2.2-hotfix-fabric.jar",
-      "side": "both",
-      "optional": false,
-      "legacyHashes": []
-    },
-    {
-      "id": "dreamshift_pack_compat",
-      "filename": "dreamshift-pack-compat-0.1.3.jar",
-      "sha256": "62f1d1761ba0d65963867d286d3d9e02c4b870fc6eb30dd5e5e737080713f90f",
-      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-portal-login-fix/dreamshift-pack-compat-0.1.3.jar",
-      "side": "both",
-      "optional": false,
-      "legacyHashes": [
-        "af3a9d4231e8dba2ebbe60017aa77e91824a50b8ee40f5cc7f3cba7b42abf7a6",
-        "82a695d027859756c1527600d9b96ade64ac52d503810c6d2bab070c61df4486",
-        "24190f4cb92ef242ecc627fd60780ee959a096ea45c8e5af156ab1b214ad4dd4"
-      ]
-    },
-    {
       "id": "durabilitytooltip",
       "filename": "durabilitytooltip-1.2.0-fabric-mc1.20.4.jar",
       "sha256": "e55b75bfa66a37f7d8da7f6c05563a64b055bb6faa4eb4f9384f08d6e59385bf",
@@ -669,17 +648,6 @@
       "side": "both",
       "optional": false,
       "legacyHashes": []
-    },
-    {
-      "id": "immersive_portals_updated",
-      "filename": "immersive-portals-updated-6.4.1-mc1.20.1-fabric-cca-fix.jar",
-      "sha256": "6f2da61765d020fc8f0099cd6f8affc5a5be6697a0afebe43ca47ea76bfdaa95",
-      "url": "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-21-portals-641/immersive-portals-updated-6.4.1-mc1.20.1-fabric-cca-fix.jar",
-      "side": "both",
-      "optional": false,
-      "legacyHashes": [
-        "50badec473620ebf40df43ac4cf0fbc5dfd3f246fe63ac5d7083bedc7e398099"
-      ]
     },
     {
       "id": "improved_anvils",
@@ -1638,7 +1606,7 @@
     "mods/armorchroma.pw.toml": "0e7d95356e380f054cbd284332efe17a68c2eeda09ade8dbcc506829a4a4a395",
     "mods/badpackets.pw.toml": "e29a0911e68262918590d902861e9bb696ce2caa1f6d4a468354797251489c8d",
     "mods/banhammer.pw.toml": "4bc0b006b0a2974cb5f4f9b2ceda478d3ab7b9f459edb259c554529441116a74",
-    "mods/bar_connections_preview.pw.toml": "cae27d49ee89ce3d55b182c5e63abd37c44a54e8b2b3a31d186fb05376b12008",
+    "mods/bar_connections_preview.pw.toml": "3ee6ae5af513bb877c77f472abb1947594fa6b116db24cd7135e567ffd642b61",
     "mods/betteradvancements.pw.toml": "a275644727125907514dc9b2c6b5c8d33cdc8fc694a64c27df36e903950bcdcf",
     "mods/betterthirdperson.pw.toml": "cf6801d34f496428a1648893e4bfadf83bb78601e83482eaa48d6f9b61bd2894",
     "mods/bookshelf.pw.toml": "5effa242c0d8fdcb73efa817e7959c8d8a88b60621fb2de97f7aa3c61b5c241d",
@@ -1675,8 +1643,6 @@
     "mods/dark-loading-screen.pw.toml": "0f8a9627f3bc0abc7b1153f2b2b007b50c87a2dbf75d5ba55d3ea1fb8c1c6606",
     "mods/distantfriends.pw.toml": "b2f4c1077e4e6b66f6d2a0be6a1f737c042df65c6a6a40af4172c52c1006078b",
     "mods/door_knocking.pw.toml": "bc5dd26976c9261188b48d043d92398c426bcca115e61685d7fd3dddaa4ba0c9",
-    "mods/dreamshift.pw.toml": "b616aa1106c96b6cec8953c4132074eebc907399baae00a67f2bc035bb5a79e6",
-    "mods/dreamshift_pack_compat.pw.toml": "2dd760567ca977a7ae7ec54c0c9487b2df34c285c29776a2a1503a0de922c818",
     "mods/durabilitytooltip.pw.toml": "69912ab9b5344c30f963f3f0c6e3d6cbfbb99274bf3bebd0b72a4476beb066b2",
     "mods/egg-of-capitalism.pw.toml": "485ff43e74c7c8d2dd79588fa9133bd2ed3c024e48614b71df32b54015c31f11",
     "mods/elytraslot.pw.toml": "c1e3f59d7365edbaeaf218b9cd4b8161f1fd2e516ce36eba3ab1f80de719042a",
@@ -1701,7 +1667,6 @@
     "mods/horseman.pw.toml": "3edb4f90925a6a768abc8b82b1cdc08a604cb52247e4b27cb7bcf13f0540fa3c",
     "mods/immediatelyfast.pw.toml": "bc300d6fff4cd85701e85327ad1fc39dcf404a7b3a9a9b0ec386b14c345aef7e",
     "mods/immersive_paintings.pw.toml": "3e37bb9532f8f7293aa0fc5aa855fa756335de8b320a80f35a705185db0ca22a",
-    "mods/immersive_portals_updated.pw.toml": "22a1ac381d0c707072f1a9e56d19dda82661ad33ea7d8c338c6fcde2a846e996",
     "mods/improved_anvils.pw.toml": "0a067b013f93af52e91ff20f2283d5fd29b143fd8b63f898165a27da8bd6b4b6",
     "mods/improvedmobs.pw.toml": "864eb9991b51c6b35da5880f0d0eef288f0129075787c2703a5cffb33dc186a0",
     "mods/indium.pw.toml": "40f4a7194db6c7d4df3383bc740f710b4d1392c7161a2da4edec8ad7c5f9b946",
@@ -1797,8 +1762,8 @@
     "mods/yet_another_config_lib_v3.pw.toml": "9dbee8ff99e7320ee11f581372375ce81d773075b52e45c53557f2c526e664a3",
     "mods/you_died.pw.toml": "c9a6e029fb7404abc65c7104ed76b9fca59369f2df4e7db2296c71fb9091e0d2",
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
-    "index.toml": "b068da3d4b27322c50f032b54c468deb189274c4c3156bd0f51deb58d548a66c",
-    "pack.toml": "ac56a982921f4fb2ff45e3834fd2c57ba7e20666f6059299e39a52ff809147a8"
+    "index.toml": "32435ae8e148948acc5a3ffa5c74ff11496521263c976894a161d9f6049dd255",
+    "pack.toml": "145af0fc5aa81a77beeed492a6545edd9a71a4eefd8a308214a85fc74986d38e"
   },
   "retired": [
     {
@@ -1830,6 +1795,28 @@
       "id": "immersive_portals",
       "hashes": [
         "e1a318c696a16158b93855da9d4fcd4f606fc6b1053f08328d013b9cf23fa76e"
+      ]
+    },
+    {
+      "id": "dreamshift",
+      "hashes": [
+        "58a0cae7dc561ed46d52ee1ed44c06f68c1e1a07a58524d9a6935f54a4f3058c"
+      ]
+    },
+    {
+      "id": "dreamshift_pack_compat",
+      "hashes": [
+        "af3a9d4231e8dba2ebbe60017aa77e91824a50b8ee40f5cc7f3cba7b42abf7a6",
+        "82a695d027859756c1527600d9b96ade64ac52d503810c6d2bab070c61df4486",
+        "24190f4cb92ef242ecc627fd60780ee959a096ea45c8e5af156ab1b214ad4dd4",
+        "62f1d1761ba0d65963867d286d3d9e02c4b870fc6eb30dd5e5e737080713f90f"
+      ]
+    },
+    {
+      "id": "immersive_portals_updated",
+      "hashes": [
+        "50badec473620ebf40df43ac4cf0fbc5dfd3f246fe63ac5d7083bedc7e398099",
+        "6f2da61765d020fc8f0099cd6f8affc5a5be6697a0afebe43ca47ea76bfdaa95"
       ]
     }
   ]

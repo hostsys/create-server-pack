@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "mods/bar_connections_preview.pw.toml"
-hash = "cae27d49ee89ce3d55b182c5e63abd37c44a54e8b2b3a31d186fb05376b12008"
+hash = "3ee6ae5af513bb877c77f472abb1947594fa6b116db24cd7135e567ffd642b61"
 metafile = true
 
 [[files]]
@@ -221,16 +221,6 @@ hash = "bc5dd26976c9261188b48d043d92398c426bcca115e61685d7fd3dddaa4ba0c9"
 metafile = true
 
 [[files]]
-file = "mods/dreamshift.pw.toml"
-hash = "b616aa1106c96b6cec8953c4132074eebc907399baae00a67f2bc035bb5a79e6"
-metafile = true
-
-[[files]]
-file = "mods/dreamshift_pack_compat.pw.toml"
-hash = "2dd760567ca977a7ae7ec54c0c9487b2df34c285c29776a2a1503a0de922c818"
-metafile = true
-
-[[files]]
 file = "mods/durabilitytooltip.pw.toml"
 hash = "69912ab9b5344c30f963f3f0c6e3d6cbfbb99274bf3bebd0b72a4476beb066b2"
 metafile = true
@@ -348,11 +338,6 @@ metafile = true
 [[files]]
 file = "mods/immersive_paintings.pw.toml"
 hash = "3e37bb9532f8f7293aa0fc5aa855fa756335de8b320a80f35a705185db0ca22a"
-metafile = true
-
-[[files]]
-file = "mods/immersive_portals_updated.pw.toml"
-hash = "22a1ac381d0c707072f1a9e56d19dda82661ad33ea7d8c338c6fcde2a846e996"
 metafile = true
 
 [[files]]

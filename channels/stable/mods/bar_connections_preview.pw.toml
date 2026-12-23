@@ -1,8 +1,8 @@
 name = "bar_connections_preview"
-filename = "create-client-fixes-1.0.1.jar"
+filename = "create-client-fixes-1.0.2.jar"
 side = "client"
 
 [download]
 hash-format = "sha256"
-hash = "75c8d64d7da88436fed9320dee59579b894759a912d654d7fe9d7dd74372b834"
-url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-19-armor-hud/create-client-fixes-1.0.1.jar"
+hash = "a595ac7fa7135693ff3a33dad99d2633edee87da36229d75065db51205a1ccea"
+url = "https://github.com/hostsys/create-server-pack/releases/download/pack-2026-12-22-no-dreamshift/create-client-fixes-1.0.2.jar"
