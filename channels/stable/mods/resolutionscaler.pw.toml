@@ -1,0 +1,13 @@
+name = "resolutionscaler"
+filename = "GGTU-5.2.5+mc1.20-1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha256"
+hash = "3762f775f2bc61bee36e4e098445c1b6a205cfd7328f2780529ff0fc6470bcd1"
+url = "https://cdn.modrinth.com/data/yUGpMO4t/versions/lGLYHLAr/GGTU-5.2.5%2Bmc1.20-1.20.1.jar"
+
+[option]
+optional = true
+default = true
+description = "optional client feature; your personal settings are not managed"

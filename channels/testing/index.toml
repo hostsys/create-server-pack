@@ -814,3 +814,8 @@ metafile = true
 file = "mods/create_copper_and_zinc.pw.toml"
 hash = "48de8bd9e62bdc368f9eef7a12832d4a1e6bf3a50fc364d1f99932edbcba5ac8"
 metafile = true
+
+[[files]]
+file = "mods/resolutionscaler.pw.toml"
+hash = "76a3cdb58622c7d25128d16219516035fd5f2d83baa753a5180ebf1cd1548bcb"
+metafile = true

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "pack-2026-12-23-create-addons",
+  "version": "pack-2026-12-23-ggtu",
   "minecraft": "1.20.1",
   "fabric": "0.18.5",
   "mods": [
@@ -1596,6 +1596,15 @@
       "side": "both",
       "optional": false,
       "legacyHashes": []
+    },
+    {
+      "id": "resolutionscaler",
+      "filename": "GGTU-5.2.5+mc1.20-1.20.1.jar",
+      "sha256": "3762f775f2bc61bee36e4e098445c1b6a205cfd7328f2780529ff0fc6470bcd1",
+      "url": "https://cdn.modrinth.com/data/yUGpMO4t/versions/lGLYHLAr/GGTU-5.2.5%2Bmc1.20-1.20.1.jar",
+      "side": "client",
+      "optional": true,
+      "legacyHashes": []
     }
   ],
   "metadata": {
@@ -1762,8 +1771,9 @@
     "mods/zoomify.pw.toml": "9936a8febcc6726475f0834233a6c46d045782d38d02193d43187366916fcefe",
     "mods/createframed.pw.toml": "decccf9d806fae0a36e130f570dc60ce7d8d19af3b5e42d66a2d28555ee79547",
     "mods/create_copper_and_zinc.pw.toml": "48de8bd9e62bdc368f9eef7a12832d4a1e6bf3a50fc364d1f99932edbcba5ac8",
-    "index.toml": "d2891f571769b2a863bc284f4c0972cbef9a4296db6c57aa576fc3d9957dbb70",
-    "pack.toml": "0b11f0ac6892890704fc536ba4274cb7d46b6ecc5e7340a8a7f9b5b2db536145"
+    "mods/resolutionscaler.pw.toml": "76a3cdb58622c7d25128d16219516035fd5f2d83baa753a5180ebf1cd1548bcb",
+    "index.toml": "f6daeccc0ce13ab61ddd70441406acdae35dfd8584c3639b3f52485c158dbb7a",
+    "pack.toml": "6438be7b83911ce7d72109f73e2ead1536044cd0631efd5cd7ac1f4d9274ecab"
   },
   "retired": [
     {
